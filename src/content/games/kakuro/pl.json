@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro dla Kindle i e-ink — za darmo, bez pobierania",
+    "description": "Graj w Kakuro za darmo w przeglądarce Kindle, BOOX lub Kobo. Bez pobierania i instalacji — łamigłówki liczbowe stworzone z myślą o ekranach e-ink."
+  },
+  "h1": "Kakuro dla Kindle i e-ink — za darmo, bez pobierania",
+  "tagline": "Wypełnij każdy ciąg cyframi 1–9 tak, aby suma zgadzała się ze wskazówką — nowe Kakuro z jednym rozwiązaniem, generowane prosto w przeglądarce Kindle Paperwhite, Scribe lub BOOX.",
+  "howToPlay": {
+    "steps": [
+      "Wybierz poziom trudności. Łatwy to plansza 6×6, Trudny — 8×8. W obu przypadkach generator tworzy nową łamigłówkę w przeglądarce i udowadnia za pomocą solvera, że ma dokładnie jedno rozwiązanie, więc wszystko da się wywnioskować i nigdy nie trzeba zgadywać.",
+      "Czytaj pola wskazówek. Pole podzielone przekątną niesie dwie sumy docelowe: liczba w prawym górnym rogu to suma ciągu na prawo, liczba w lewym dolnym rogu to suma ciągu poniżej. Ciąg to pas białych pól aż do następnego czarnego pola lub pola wskazówki.",
+      "Wpisz cyfrę. Dotknij dowolnego białego pola, aby je zaznaczyć — pojawi się gruba ramka — a potem dotknij cyfry na klawiaturze ekranowej lub naciśnij 1–9 na klawiaturze fizycznej. Cyfry 1–9 mogą się powtarzać na planszy, ale nigdy w obrębie jednego ciągu, a suma każdego ciągu musi równać się wskazówce.",
+      "Zapisuj kandydatów. Włącz Notatki, a klawiatura będzie wpisywać małe cyfry kandydujące zamiast ostatecznej odpowiedzi — dokładnie tak, jak przy rozwiązywaniu ołówkiem; na poziomie Trudnym to niemal niezbędne. Notatki nie liczą się jako ruchy i nie uruchamiają stopera.",
+      "Sprawdź. W trakcie gry nic nie jest oznaczane; naciśnij Sprawdź, gdy chcesz drugiej opinii, a każde pole łamiące zasady — powtórzona cyfra w ciągu, ciąg, którego sumy nie da się już osiągnąć — zostanie odwrócone na biało-czarne. Każda kolejna zmiana zdejmuje oznaczenia.",
+      "Popraw błędy. Usuń czyści zaznaczone pole, Cofnij cofa ostatnie ruchy po jednym, a jeśli masz klawiaturę, strzałki przesuwają kursor po planszy, pomijając pola wskazówek i pola czarne.",
+      "Ukończ planszę. Łamigłówka jest rozwiązana, gdy wszystkie białe pola są wypełnione i każdy ciąg sumuje się do swojej wskazówki. Stoper startuje wraz z pierwszą wpisaną cyfrą, a plansza zapisuje się na bieżąco — zamknij przeglądarkę i wróć dokładnie tam, gdzie skończyłeś."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 i nowsze)",
+        "status": "yes",
+        "note": "Wbudowana przeglądarka uruchamia całą grę; wymagane oprogramowanie 5.13.7 lub nowsze. Plansza 6×6 zachowuje wygodny rozmiar pól na ekranie 6,8 cala."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Ekran 10,2 cala bez trudu mieści nawet planszę 8×8 na poziomie Trudnym, łącznie z cyframi wskazówek."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Ten sam silnik przeglądarki co w nowszych Paperwhite — gra celowo pozostaje czarno-biała."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma i podobne)",
+        "status": "yes",
+        "note": "Pełna przeglądarka Chromium, najpłynniejsze doświadczenie na e-ink; z podłączoną klawiaturą masz strzałki, cyfry i skróty N, U i C."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage i podobne)",
+        "status": "limited",
+        "note": "Wbudowana przeglądarka jest przestarzała i może nie uruchomić łamigłówki na każdym modelu lub oprogramowaniu."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Brak oficjalnej aplikacji przeglądarki; rozwiązania firm trzecich wymagają jailbreaku tabletu."
+      },
+      {
+        "device": "Starsze Kindle (przeglądarka eksperymentalna)",
+        "status": "no",
+        "note": "Przeglądarki eksperymentalne sprzed 2016 roku nie obsługują nowoczesnego JavaScriptu — stronę da się przeczytać, ale gra się nie uruchomi."
+      }
+    ]
+  },
+  "whyEInk": "Kakuro to łamigłówka dla głowy, nie dla refleksu: nic tu nie miga, nie animuje się i nie przerysowuje za planszą. Zmienia się tylko pole, którego dotkniesz, więc ekran e-ink zachowuje się jak zadrukowany papier — wygodny podczas długich sesji w świetle dziennym i praktycznie bez zużycia baterii.",
+  "faq": [
+    {
+      "q": "Czy to naprawdę darmowe?",
+      "a": "Tak. Każde Kakuro jest darmowe, bez konta, bez paywalla i bez reklam. Plansza powstaje na twoim urządzeniu w chwili rozpoczęcia, więc nie trzeba kupować żadnego pakietu łamigłówek ani się rejestrować — serwis należy do rodziny Inkme i działa razem z darmowymi narzędziami dla czytników w serwisie głównym."
+    },
+    {
+      "q": "Czy zadziała na moim Kindle Paperwhite?",
+      "a": "Jeśli twój Paperwhite to model z 2021 roku lub nowszy z oprogramowaniem 5.13.7 lub nowszym, to tak — otwórz wbudowaną przeglądarkę, wpisz adres i zacznij grać. Starsze Paperwhite z wczesną przeglądarką eksperymentalną wyświetlą tę stronę jako tekst, ale nie uruchomią samej łamigłówki."
+    },
+    {
+      "q": "Czy muszę robić jailbreak Kindle?",
+      "a": "Nie. Gra działa w całości we wbudowanej przeglądarce internetowej Kindle. Nie trzeba instalować aplikacji, nakładać łatek ani ryzykować gwarancji — otwarcie strony to dla Kindle zupełnie normalna czynność. Jeśli twoje urządzenie potrafi wczytać stronę, wczyta też tę grę."
+    },
+    {
+      "q": "Czy mogę grać offline?",
+      "a": "Przy pierwszym otwarciu strony potrzebne jest połączenie z internetem, bo serwis jest dostarczany jako zwykła strona, a nie aplikacja do pobrania. Potem łamigłówka jest generowana i sprawdzana na twoim urządzeniu — ale przeglądarki czytników nie są stworzone do pracy offline, więc przy starcie lepiej być połączonym."
+    }
+  ],
+  "cta": {
+    "label": "Podoba Ci się Kakuro? Zamień dowolny artykuł z sieci w EPUB i przeczytaj go na Kindle — darmowe narzędzia na e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro für Kindle & E-Ink — kostenlos, ohne Download",
+    "description": "Spielen Sie Kakuro kostenlos im Browser auf Kindle, BOOX oder Kobo. Kein Download, keine Installation — Zahlenrätsel für E-Ink-Displays."
+  },
+  "h1": "Kakuro für Kindle & E-Ink — kostenlos, ohne Download",
+  "tagline": "Füllen Sie jede Reihe mit Ziffern 1–9, deren Summe der Vorgabe entspricht — jedes Rätsel hat genau eine Lösung und wird direkt im Browser Ihres Kindle Paperwhite, Scribe oder BOOX erzeugt.",
+  "howToPlay": {
+    "steps": [
+      "Schwierigkeit wählen. Leicht bringt ein 6×6-Feld, Schwer ein 8×8-Feld. In beiden Fällen erzeugt der Generator im Browser ein neues Rätsel und weist mit dem Löser nach, dass es genau eine Lösung gibt — jedes Feld lässt sich also ableiten, nichts muss geraten werden.",
+      "Hinweisfelder lesen. Ein diagonal geteiltes Feld trägt zwei Zielwerte: Die Zahl oben rechts ist die Summe der Reihe rechts daneben, die Zahl unten links die Summe der Reihe darunter. Eine Reihe ist eine Folge weißer Felder bis zum nächsten schwarzen Feld oder Hinweisfeld.",
+      "Ziffer eintragen. Tippen Sie ein weißes Feld an — es bekommt einen dicken Rahmen — und dann auf eine Ziffer des Ziffernblocks oder drücken Sie 1–9 auf der Tastatur. Ziffern 1–9 dürfen sich auf dem Brett wiederholen, innerhalb einer Reihe aber nie, und jede Reihe muss ihre Vorgabe ergeben.",
+      "Kandidaten notieren. Mit eingeschalteten Notizen schreibt der Ziffernblock kleine Kandidatenziffern statt einer endgültigen Antwort — wie beim Lösen mit Bleistift, und auf Schwer praktisch unverzichtbar. Notizen zählen nicht als Zug und starten die Uhr nicht.",
+      "Prüfen. Während des Spiels wird nichts markiert; drücken Sie Prüfen, wenn Sie eine zweite Meinung wollen, und jedes Feld, das eine Regel bricht — doppelte Ziffer in einer Reihe, eine Reihe, deren Summe nicht mehr aufgeht — wird schwarz-weiß invertiert. Jede weitere Änderung löscht die Markierungen wieder.",
+      "Fehler beheben. Löschen leert das markierte Feld, Zurück nimmt die letzten Züge einzeln zurück, und mit einer Tastatur bewegen die Pfeiltasten den Cursor über das Brett und überspringen dabei Hinweis- und schwarze Felder.",
+      "Feld füllen. Gelöst ist das Rätsel, wenn jedes weiße Feld gefüllt ist und jede Reihe ihre Vorgabe trifft. Die Uhr startet mit der ersten Ziffer, und der Spielstand wird laufend gespeichert — schließen Sie den Browser und machen Sie später genau dort weiter."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 und neuer)",
+        "status": "yes",
+        "note": "Der integrierte Browser führt das Spiel vollständig aus; Firmware 5.13.7 oder neuer wird benötigt. Das 6×6-Feld behält auf dem 6,8-Zoll-Bildschirm eine bequeme Tippgröße."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Das 10,2-Zoll-Display zeigt auch das 8×8-Feld der Stufe Schwer in angenehmer Größe, einschließlich der Hinweiszahlen."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Gleiche Browser-Engine wie aktuelle Paperwhites — das Spiel bleibt bewusst schwarz-weiß."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma und ähnliche)",
+        "status": "yes",
+        "note": "Vollständiger Chromium-Browser, das flüssigste E-Ink-Erlebnis; mit angeschlossener Tastatur stehen Pfeiltasten, Ziffern und die Kürzel N, U und C bereit."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage und ähnliche)",
+        "status": "limited",
+        "note": "Der integrierte Browser ist veraltet und führt das Rätsel nicht auf jedem Modell oder jeder Firmware aus."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Keine offizielle Browser-App; Alternativen aus fremder Hand erfordern einen Jailbreak."
+      },
+      {
+        "device": "Ältere Kindles (experimenteller Browser)",
+        "status": "no",
+        "note": "Experimentelle Browser von vor 2016 können kein modernes JavaScript ausführen — die Seite bleibt lesbar, das Spiel startet aber nicht."
+      }
+    ]
+  },
+  "whyEInk": "Kakuro ist ein Denkspiel, kein Geschicklichkeitsspiel: Hier blinkt nichts, es gibt keine Animationen und keine Neuzeichnungen hinter dem Spielfeld. Nur das Feld, das Sie berühren, ändert sich — ein E-Ink-Display verhält sich wie bedrucktes Papier, angenehm für lange Sitzungen bei Tageslicht und praktisch ohne Akkuverbrauch.",
+  "faq": [
+    {
+      "q": "Ist das wirklich kostenlos?",
+      "a": "Ja. Jedes Kakuro ist kostenlos spielbar, ohne Konto, ohne Bezahlschranke und ohne Werbung. Das Brett wird im Moment des Starts auf Ihrem Gerät erzeugt, es gibt also kein Rätselpaket zu kaufen und nichts zu registrieren — die Seite gehört zur Inkme-Familie und wird zusammen mit den kostenlosen E-Reader-Werkzeugen der Hauptseite betrieben."
+    },
+    {
+      "q": "Funktioniert es auf meinem Kindle Paperwhite?",
+      "a": "Wenn Ihr Paperwhite ein Modell von 2021 oder neuer mit Firmware 5.13.7 oder neuer ist, ja — öffnen Sie den integrierten Browser, geben Sie die Adresse ein und legen Sie los. Ältere Paperwhites mit dem frühen experimentellen Browser zeigen diese Seite als Text, können das Rätsel aber nicht ausführen."
+    },
+    {
+      "q": "Muss ich meinen Kindle jailbreaken?",
+      "a": "Nein. Das Spiel läuft vollständig im integrierten Webbrowser Ihres Kindle. Es gibt keine App zum Nachladen, keinen Eingriff und kein Garantierisiko — eine Webseite zu öffnen ist für einen Kindle ganz normal. Wenn Ihr Gerät eine Webseite laden kann, lädt es auch dieses Spiel."
+    },
+    {
+      "q": "Kann ich offline spielen?",
+      "a": "Beim ersten Öffnen der Seite brauchen Sie eine Internetverbindung, denn die Seite wird als normale Webseite ausgeliefert und nicht als herunterladbare App. Danach werden Rätsel und Prüfung auf Ihrem Gerät erzeugt — E-Reader-Browser sind aber nicht für den Offline-Betrieb gebaut, bleiben Sie also beim Starten verbunden."
+    }
+  ],
+  "cta": {
+    "label": "Kakuro gefällt Ihnen? Verwandeln Sie jeden Webartikel in ein EPUB und lesen Sie ihn auf dem Kindle — kostenlose Werkzeuge auf e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

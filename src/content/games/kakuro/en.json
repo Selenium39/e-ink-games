@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro for Kindle & E-Ink — Free, No Download",
+    "description": "Play free Kakuro in your browser on Kindle, BOOX or Kobo. No download, no install — number-sum puzzles made for e-ink screens."
+  },
+  "h1": "Kakuro for Kindle & E-Ink — Free, No Download",
+  "tagline": "Fill every run with digits 1–9 that add up to its clue — a fresh Kakuro with exactly one solution, generated right in your Kindle Paperwhite, Scribe or BOOX browser.",
+  "howToPlay": {
+    "steps": [
+      "Pick a difficulty. Easy gives you a 6×6 board, Hard an 8×8 one. Either way the generator builds a fresh puzzle in your browser and proves it has exactly one solution before you see it, so every digit can be deduced and never has to be guessed.",
+      "Read the clue cells. A cell split by a diagonal carries two target sums: the number in the upper right corner is the sum of the run to its right, the number in the lower left corner is the sum of the run below it. A run is a stretch of white cells that ends at the next black or clue cell.",
+      "Fill a cell. Tap any white cell to select it — it gets a thick outline — then tap a digit on the number pad or press 1–9 on a keyboard. Digits 1–9 may repeat across the board but never inside the same run, and every run has to add up to its clue.",
+      "Pencil in candidates. Switch on Notes and the pad writes small candidate digits instead of a final answer — the same pencil-and-paper habit that makes Hard boards tractable. Notes never count as moves and never start the clock.",
+      "Check your work. Nothing is flagged while you play; press Check when you want a second pair of eyes and every cell that breaks a rule — a repeated digit in a run, a run whose sum can no longer work — is inverted to white-on-black. Any further edit clears the marks again.",
+      "Fix mistakes. Erase clears the selected cell, Undo steps back through your recent moves one at a time, and arrow keys move the cursor across the board, skipping clue and black cells, if your device has a keyboard.",
+      "Finish the grid. The puzzle is solved when every white cell is filled and every run adds up to its clue. The timer starts with your first digit, and your board is saved as you go — close the browser and pick up where you left off."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "The built-in browser runs the full game; needs firmware 5.13.7 or newer. The 6×6 board keeps every cell at a comfortable tap size on the 6.8-inch screen."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "The 10.2-inch screen shows even the 8×8 Hard board at a comfortable size, clue numbers included."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Same browser engine as recent Paperwhites — the game stays black-and-white by design."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Full Chromium browser, the smoothest e-ink experience; a paired keyboard gives you arrow keys, digits and the N, U and C shortcuts."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "The built-in browser is dated and may not run the puzzle on every model or firmware version."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No official browser app; third-party options require jailbreaking the tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Pre-2016 experimental browsers can't run modern JavaScript — this page stays readable, but the game won't start."
+      }
+    ]
+  },
+  "whyEInk": "Kakuro is a thinking puzzle, not a twitch game: nothing here blinks, animates or redraws behind the grid. Only the cell you touch changes, so an e-ink screen behaves like printed paper — comfortable for long sessions in daylight, at essentially zero battery cost.",
+  "faq": [
+    {
+      "q": "Is it really free?",
+      "a": "Yes. Every Kakuro is free to play with no account, no paywall and no ads. Each board is generated on your device the moment you start, so there is no puzzle pack to buy and nothing to sign up for — the site is part of the Inkme family and runs alongside the free e-reader tools on the main site."
+    },
+    {
+      "q": "Does it work on my Kindle Paperwhite?",
+      "a": "If your Paperwhite is a 2021 or later model on firmware 5.13.7 or newer, yes — open the built-in browser, type in the site address and start playing. Older Paperwhites with the early experimental browser can display this page as plain text, but they cannot run the puzzle itself."
+    },
+    {
+      "q": "Do I need to jailbreak my Kindle?",
+      "a": "No. The game runs entirely in your Kindle's built-in web browser. There is no app to sideload, no hack to apply and no warranty to worry about — opening a website is an ordinary thing for a Kindle to do. If your device can load a web page, it can load this game."
+    },
+    {
+      "q": "Can I play offline?",
+      "a": "You need an internet connection the first time you open the page, because the site is delivered as a normal web page rather than a downloadable app. After it loads, the puzzle is generated and checked on your device — but e-reader browsers are not built for offline use, so plan on being connected when you start."
+    }
+  ],
+  "cta": {
+    "label": "Enjoying Kakuro? Turn any web article into an EPUB and read it on your Kindle — free tools at e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

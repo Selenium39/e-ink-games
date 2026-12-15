@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro para Kindle y tinta electrónica — gratis, sin descarga",
+    "description": "Juega gratis al Kakuro en el navegador de tu Kindle, BOOX o Kobo. Sin descargas ni instalaciones: sudokus de sumas pensados para pantallas de tinta electrónica."
+  },
+  "h1": "Kakuro para Kindle y tinta electrónica — gratis, sin descarga",
+  "tagline": "Rellena cada tramo con cifras del 1 al 9 que sumen la pista: un Kakuro nuevo con una única solución, generado en el navegador de tu Kindle Paperwhite, Scribe o BOOX.",
+  "howToPlay": {
+    "steps": [
+      "Elige dificultad. Fácil te da un tablero de 6×6 y Difícil uno de 8×8. En ambos casos el generador crea un tablero nuevo en tu navegador y demuestra con el solucionador que tiene exactamente una solución, así que todo se deduce y nunca hay que adivinar.",
+      "Lee las casillas de pista. Una casilla dividida por una diagonal lleva dos sumas objetivo: el número de la esquina superior derecha es la suma del tramo que queda a su derecha, y el de la esquina inferior izquierda es la suma del tramo de debajo. Un tramo son casillas blancas seguidas hasta la siguiente casilla negra o de pista.",
+      "Escribe una cifra. Toca cualquier casilla blanca para seleccionarla — aparece un marco grueso — y luego toca una cifra del teclado numérico o pulsa 1–9 en un teclado físico. Las cifras del 1 al 9 pueden repetirse en el tablero, pero nunca dentro de un mismo tramo, y cada tramo tiene que sumar su pista.",
+      "Anota candidatos. Activa Notas y el teclado escribirá pequeñas cifras candidatas en lugar de una respuesta definitiva: el mismo hábito del lápiz y el papel que hace tratables los tableros difíciles. Las notas no cuentan como movimientos ni ponen en marcha el cronómetro.",
+      "Comprueba. Mientras juegas no se marca nada; pulsa Comprobar cuando quieras una segunda opinión y cada casilla que incumpla una regla — una cifra repetida en un tramo, un tramo cuya suma ya no es posible — se invertirá a blanco sobre negro. Cualquier cambio posterior borra las marcas.",
+      "Corrige errores. Borrar vacía la casilla seleccionada, Deshacer retrocede tus últimos movimientos uno a uno y, si tienes teclado, las flechas mueven el cursor por el tablero saltándose las casillas de pista y las negras.",
+      "Termina el tablero. El puzle queda resuelto cuando todas las casillas blancas están llenas y cada tramo suma su pista. El cronómetro arranca con tu primera cifra y el tablero se guarda sobre la marcha: cierra el navegador y continúa donde lo dejaste."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 y posteriores)",
+        "status": "yes",
+        "note": "El navegador integrado ejecuta el juego completo; necesita firmware 5.13.7 o posterior. El tablero de 6×6 mantiene un tamaño de toque cómodo en la pantalla de 6,8 pulgadas."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "La pantalla de 10,2 pulgadas muestra con holgura incluso el tablero de 8×8 de Difícil, incluidas las cifras de pista."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "El mismo motor de navegador que los Paperwhite recientes; el juego es blanco y negro a propósito."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma y similares)",
+        "status": "yes",
+        "note": "Navegador Chromium completo, la experiencia más fluida en tinta electrónica; con un teclado conectado tienes flechas, cifras y los atajos N, U y C."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage y similares)",
+        "status": "limited",
+        "note": "El navegador integrado es antiguo y puede no ejecutar el puzle en todos los modelos o versiones de firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No hay aplicación de navegador oficial; las alternativas de terceros requieren hacer jailbreak a la tableta."
+      },
+      {
+        "device": "Kindles antiguos (navegador experimental)",
+        "status": "no",
+        "note": "Los navegadores experimentales anteriores a 2016 no ejecutan JavaScript moderno: la página se lee, pero el juego no arranca."
+      }
+    ]
+  },
+  "whyEInk": "El Kakuro es un puzle de pensar, no de reflejos: aquí nada parpadea, se anima ni se redibuja detrás del tablero. Solo cambia la casilla que tocas, así que una pantalla de tinta electrónica se comporta como el papel impreso: cómoda para sesiones largas a plena luz y con un coste de batería prácticamente nulo.",
+  "faq": [
+    {
+      "q": "¿Es realmente gratis?",
+      "a": "Sí. Todos los Kakuro son gratis, sin cuenta, sin muro de pago y sin anuncios. Cada tablero se genera en tu dispositivo en el momento de empezar, así que no hay ningún paquete de puzles que comprar ni nada que registrar: el sitio forma parte de la familia Inkme y se mantiene junto a las herramientas gratuitas para lectores de la web principal."
+    },
+    {
+      "q": "¿Funciona en mi Kindle Paperwhite?",
+      "a": "Si tu Paperwhite es un modelo de 2021 o posterior con firmware 5.13.7 o más reciente, sí: abre el navegador integrado, escribe la dirección y empieza a jugar. Los Paperwhite más antiguos con el navegador experimental primitivo pueden leer esta página como texto, pero no ejecutar el puzle."
+    },
+    {
+      "q": "¿Necesito hacer jailbreak a mi Kindle?",
+      "a": "No. El juego se ejecuta íntegramente en el navegador web integrado de tu Kindle. No hay ninguna aplicación que instalar, ningún parche que aplicar ni garantía que arriesgar: abrir una web es algo normal para un Kindle. Si tu dispositivo puede cargar una página web, puede cargar este juego."
+    },
+    {
+      "q": "¿Puedo jugar sin conexión?",
+      "a": "Necesitas conexión la primera vez que abres la página, porque el sitio se entrega como una web normal y no como una aplicación descargable. Después, el puzle se genera y se comprueba en tu dispositivo; eso sí, los navegadores de los lectores no están pensados para usarse sin conexión, así que cuenta con estar conectado al empezar."
+    }
+  ],
+  "cta": {
+    "label": "¿Te gusta el Kakuro? Convierte cualquier artículo web en un EPUB y léelo en tu Kindle: herramientas gratuitas en e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

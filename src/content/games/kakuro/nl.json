@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro voor Kindle en e-ink — gratis, zonder download",
+    "description": "Speel gratis Kakuro in de browser van je Kindle, BOOX of Kobo. Geen download, geen installatie — rekensom-puzzels gemaakt voor e-inkschermen."
+  },
+  "h1": "Kakuro voor Kindle en e-ink — gratis, zonder download",
+  "tagline": "Vul elke reeks met cijfers 1–9 zodat de som klopt met de aanwijzing — een verse Kakuro met precies één oplossing, direct gemaakt in de browser van je Kindle Paperwhite, Scribe of BOOX.",
+  "howToPlay": {
+    "steps": [
+      "Kies een moeilijkheid. Makkelijk geeft een bord van 6×6, Moeilijk een van 8×8. In beide gevallen maakt de generator een nieuwe puzzel in je browser en bewijst hij met de oplosser dat er precies één oplossing is, dus alles is af te leiden en er hoeft nooit te worden gegokt.",
+      "Lees de aanwijzingsvakjes. Een vakje dat door een diagonaal is gedeeld, draagt twee doelsommen: het getal rechtsboven is de som van de reeks rechts ervan, het getal linksonder de som van de reeks eronder. Een reeks is een strook witte vakjes tot het volgende zwarte vakje of aanwijzingsvakje.",
+      "Vul een cijfer in. Tik op een wit vakje om het te selecteren — er verschijnt een dikke rand — en tik daarna op een cijfer van het cijferblok of druk op 1–9 op een toetsenbord. De cijfers 1–9 mogen over het bord herhaald worden, maar nooit binnen dezelfde reeks, en elke reeks moet op haar aanwijzing uitkomen.",
+      "Noteer kandidaten. Zet Notities aan en het cijferblok schrijft kleine kandidaatcijfers in plaats van een definitief antwoord — precies zoals je met potlood en papier werkt, en op Moeilijk bijna onmisbaar. Notities tellen niet als zet en starten de klok niet.",
+      "Controleer. Tijdens het spelen wordt niets gemarkeerd; druk op Controleren als je een second opinion wilt en elk vakje dat een regel schendt — een dubbel cijfer in een reeks, een reeks waarvan de som niet meer haalbaar is — wordt omgekeerd naar wit-op-zwart. Elke volgende wijziging wist de markeringen.",
+      "Herstel fouten. Wissen maakt het geselecteerde vakje leeg, Ongedaan maken zet je laatste zetten één voor één terug, en met een toetsenbord verplaatsen de pijltjestoetsen de cursor over het bord, waarbij aanwijzings- en zwarte vakjes worden overgeslagen.",
+      "Maak het bord af. De puzzel is opgelost als alle witte vakjes gevuld zijn en elke reeks op haar aanwijzing uitkomt. De klok start bij je eerste cijfer en het bord wordt tijdens het spelen bewaard — sluit de browser en ga later verder waar je was."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 en later)",
+        "status": "yes",
+        "note": "De ingebouwde browser draait het hele spel; firmware 5.13.7 of nieuwer is nodig. Het 6×6-bord houdt op het 6,8-inchscherm een comfortabele tikgrootte."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Het scherm van 10,2 inch toont zelfs het 8×8-bord van Moeilijk ruim, inclusief de aanwijzingscijfers."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Dezelfde browserengine als recente Paperwhites — het spel blijft bewust zwart-wit."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma en vergelijkbare)",
+        "status": "yes",
+        "note": "Volledige Chromium-browser, de soepelste e-inkervaring; met een gekoppeld toetsenbord heb je pijltjes, cijfers en de sneltoetsen N, U en C."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage en vergelijkbare)",
+        "status": "limited",
+        "note": "De ingebouwde browser is verouderd en draait de puzzel mogelijk niet op elk model of elke firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Geen officiële browserapp; alternatieven van derden vereisen een jailbreak van de tablet."
+      },
+      {
+        "device": "Oudere Kindles (experimentele browser)",
+        "status": "no",
+        "note": "Experimentele browsers van vóór 2016 draaien geen moderne JavaScript — de pagina blijft leesbaar, maar het spel start niet."
+      }
+    ]
+  },
+  "whyEInk": "Kakuro is een denkpuzzel, geen behendigheidsspel: hier knippert niets, er zijn geen animaties en er wordt niets achter het bord opnieuw getekend. Alleen het vakje dat je aanraakt verandert, zodat een e-inkscherm zich gedraagt als bedrukt papier — prettig voor lange sessies in daglicht en vrijwel zonder batterijverbruik.",
+  "faq": [
+    {
+      "q": "Is het echt gratis?",
+      "a": "Ja. Elke Kakuro is gratis te spelen, zonder account, zonder betaalmuur en zonder advertenties. Het bord wordt op je apparaat gemaakt op het moment dat je begint, dus er is geen puzzelpakket te koop en er valt niets te registreren — de site hoort bij de Inkme-familie en draait naast de gratis e-readertools van de hoofdsite."
+    },
+    {
+      "q": "Werkt het op mijn Kindle Paperwhite?",
+      "a": "Als je Paperwhite een model van 2021 of later is met firmware 5.13.7 of nieuwer, dan ja — open de ingebouwde browser, typ het adres in en begin te spelen. Oudere Paperwhites met de vroege experimentele browser kunnen deze pagina als tekst lezen, maar de puzzel niet uitvoeren."
+    },
+    {
+      "q": "Moet ik mijn Kindle jailbreaken?",
+      "a": "Nee. Het spel draait volledig in de ingebouwde webbrowser van je Kindle. Er is geen app om te installeren, geen patch om toe te passen en geen garantie in het geding — een website openen is heel normaal voor een Kindle. Als je apparaat een webpagina kan laden, kan het ook dit spel laden."
+    },
+    {
+      "q": "Kan ik offline spelen?",
+      "a": "De eerste keer dat je de pagina opent, heb je internet nodig, want de site wordt geleverd als een gewone webpagina en niet als een downloadbare app. Daarna worden de puzzel en de controle op je apparaat gemaakt — maar e-readerbrowsers zijn niet gebouwd voor offline gebruik, dus blijf verbonden als je begint."
+    }
+  ],
+  "cta": {
+    "label": "Bevalt Kakuro? Maak van elk webartikel een EPUB en lees het op je Kindle — gratis tools op e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

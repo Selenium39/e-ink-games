@@ -71,6 +71,32 @@ export const GAMES: readonly GameMeta[] = [
     }
   },
   {
+    "slug": "kakuro",
+    "title": "Kakuro",
+    "category": "puzzle",
+    "difficulties": [
+      "easy",
+      "hard"
+    ],
+    "engineFeatures": [
+      "grid",
+      "keypad",
+      "timer",
+      "undo",
+      "notes"
+    ],
+    "seeded": true,
+    "seo": {
+      "keywordsHint": [
+        "kakuro for kindle",
+        "e ink kakuro",
+        "kakuro online free",
+        "number puzzle for kindle no download"
+      ],
+      "videoGameGenre": "Puzzle"
+    }
+  },
+  {
     "slug": "memory",
     "title": "Memory Pairs",
     "category": "puzzle",

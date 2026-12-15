@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kakuro pour Kindle et encre électronique — gratuit, sans téléchargement",
+    "description": "Jouez gratuitement au Kakuro dans le navigateur de votre Kindle, BOOX ou Kobo. Sans téléchargement ni installation : des grilles de chiffres pensées pour l'encre électronique."
+  },
+  "h1": "Kakuro pour Kindle et encre électronique — gratuit, sans téléchargement",
+  "tagline": "Remplissez chaque suite de chiffres de 1 à 9 dont la somme correspond à l'indice — un Kakuro inédit à solution unique, généré directement dans le navigateur de votre Kindle Paperwhite, Scribe ou BOOX.",
+  "howToPlay": {
+    "steps": [
+      "Choisissez une difficulté. Facile propose une grille 6×6, Difficile une grille 8×8. Dans les deux cas, le générateur crée une nouvelle grille dans votre navigateur et prouve avec le solveur qu'elle n'a qu'une seule solution : tout se déduit, rien ne se devine.",
+      "Lisez les cases indices. Une case coupée par une diagonale porte deux sommes cibles : le nombre en haut à droite est la somme de la suite qui part vers la droite, celui en bas à gauche la somme de la suite qui part vers le bas. Une suite est une rangée de cases blanches qui s'arrête à la prochaine case noire ou case indice.",
+      "Inscrivez un chiffre. Touchez une case blanche pour la sélectionner — un cadre épais apparaît — puis touchez un chiffre du pavé numérique ou appuyez sur 1 à 9 au clavier. Les chiffres de 1 à 9 peuvent se répéter sur la grille, jamais à l'intérieur d'une même suite, et chaque suite doit atteindre son indice.",
+      "Notez les candidats. Activez Notes et le pavé écrira de petits chiffres candidats au lieu d'une réponse définitive — le même réflexe que le crayon et le papier, presque indispensable en Difficile. Les notes ne comptent pas comme coups et ne déclenchent pas le chronomètre.",
+      "Vérifiez. Rien n'est signalé pendant que vous jouez ; appuyez sur Vérifier quand vous voulez un second avis et chaque case qui enfreint une règle — chiffre répété dans une suite, suite dont la somme est devenue impossible — s'inverse en blanc sur noir. Toute modification ultérieure efface les marques.",
+      "Corrigez. Effacer vide la case sélectionnée, Retour annule vos derniers coups un par un, et si vous avez un clavier, les flèches déplacent le curseur sur la grille en sautant les cases indices et les cases noires.",
+      "Terminez la grille. Le puzzle est résolu quand toutes les cases blanches sont remplies et que chaque suite atteint son indice. Le chronomètre démarre à votre premier chiffre et la grille est enregistrée au fil de l'eau : fermez le navigateur et reprenez où vous en étiez."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 et suivants)",
+        "status": "yes",
+        "note": "Le navigateur intégré fait tourner le jeu complet ; firmware 5.13.7 ou plus récent requis. La grille 6×6 garde une taille de toucher confortable sur l'écran de 6,8 pouces."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "L'écran de 10,2 pouces affiche sans peine la grille 8×8 de Difficile, chiffres indices compris."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Même moteur de navigateur que les Paperwhite récents — le jeu reste volontairement en noir et blanc."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma et similaires)",
+        "status": "yes",
+        "note": "Navigateur Chromium complet, l'expérience encre électronique la plus fluide ; avec un clavier appairé, vous avez les flèches, les chiffres et les raccourcis N, U et C."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage et similaires)",
+        "status": "limited",
+        "note": "Le navigateur intégré est ancien et peut ne pas exécuter le puzzle sur tous les modèles ou firmwares."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Pas d'application navigateur officielle ; les solutions tierces exigent un jailbreak de la tablette."
+      },
+      {
+        "device": "Kindles plus anciens (navigateur expérimental)",
+        "status": "no",
+        "note": "Les navigateurs expérimentaux d'avant 2016 n'exécutent pas le JavaScript moderne — la page reste lisible, mais le jeu ne démarre pas."
+      }
+    ]
+  },
+  "whyEInk": "Le Kakuro est un puzzle de réflexion, pas de réflexes : ici rien ne clignote, ne s'anime ni ne se redessine derrière la grille. Seule la case que vous touchez change, si bien qu'un écran à encre électronique se comporte comme du papier imprimé — confortable pour de longues séances en plein jour, pour une consommation de batterie quasi nulle.",
+  "faq": [
+    {
+      "q": "Est-ce vraiment gratuit ?",
+      "a": "Oui. Tous les Kakuro sont gratuits, sans compte, sans péage et sans publicité. Chaque grille est générée sur votre appareil au moment où vous commencez : aucun pack de grilles à acheter, rien à créer — le site fait partie de la famille Inkme et vit aux côtés des outils gratuits pour liseuses du site principal."
+    },
+    {
+      "q": "Est-ce que ça marche sur mon Kindle Paperwhite ?",
+      "a": "Si votre Paperwhite est un modèle 2021 ou plus récent avec un firmware 5.13.7 ou ultérieur, oui : ouvrez le navigateur intégré, saisissez l'adresse et jouez. Les Paperwhite plus anciens équipés du navigateur expérimental primitif peuvent lire cette page en texte, mais pas exécuter le puzzle."
+    },
+    {
+      "q": "Dois-je jailbreaker mon Kindle ?",
+      "a": "Non. Le jeu fonctionne entièrement dans le navigateur web intégré de votre Kindle. Aucune application à installer, aucun patch à appliquer, aucune garantie en jeu — ouvrir un site web est tout à fait normal pour un Kindle. Si votre appareil peut charger une page web, il peut charger ce jeu."
+    },
+    {
+      "q": "Puis-je jouer hors ligne ?",
+      "a": "Il faut une connexion la première fois que vous ouvrez la page, car le site est servi comme une page web ordinaire et non comme une application téléchargeable. Ensuite, la grille est générée et vérifiée sur votre appareil — mais les navigateurs de liseuses ne sont pas conçus pour un usage hors ligne, alors restez connecté au moment de lancer une partie."
+    }
+  ],
+  "cta": {
+    "label": "Vous aimez le Kakuro ? Transformez n'importe quel article web en EPUB et lisez-le sur votre Kindle — outils gratuits sur e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}

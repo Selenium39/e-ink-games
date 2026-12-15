@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kindle ve e-ink için Kakuro — ücretsiz, indirme yok",
+    "description": "Kindle, BOOX veya Kobo tarayıcısında Kakuro'yu ücretsiz oynayın. İndirme ve kurulum yok — e-ink ekranlar için tasarlanmış sayı toplama bulmacaları."
+  },
+  "h1": "Kindle ve e-ink için Kakuro — ücretsiz, indirme yok",
+  "tagline": "Her diziyi, toplamı ipucuna eşit olacak şekilde 1–9 rakamlarıyla doldurun — tek çözümlü yeni bir Kakuro, doğrudan Kindle Paperwhite, Scribe veya BOOX tarayıcınızda üretilir.",
+  "howToPlay": {
+    "steps": [
+      "Zorluk seçin. Kolay 6×6, Zor 8×8 tablo sunar. Her iki durumda da üretici tarayıcınızda yeni bir bulmaca kurar ve çözücüyle tam bir çözümü olduğunu kanıtlar; böylece her rakam çıkarımla bulunur, asla tahmin gerekmez.",
+      "İpucu karelerini okuyun. Köşegenle ikiye bölünen karede iki hedef toplam vardır: sağ üstteki sayı sağındaki dizinin toplamı, sol alttaki sayı altındaki dizinin toplamıdır. Dizi, bir sonraki siyah kareye ya da ipucu karesine kadar uzanan beyaz kareler şerididir.",
+      "Rakam girin. Bir beyaz kareye dokunarak seçin — kalın bir çerçeve belirir — ardından sayı tuş takımındaki bir rakama dokunun veya klavyede 1–9 tuşuna basın. 1–9 rakamları tablo genelinde tekrar edebilir, ancak aynı dizi içinde asla tekrar edemez ve her dizinin toplamı ipucuna eşit olmalıdır.",
+      "Adayları not edin. Notlar'ı açtığınızda tuş takımı kesin cevap yerine küçük aday rakamları yazar — tıpkı kalemle çözerken olduğu gibi; Zor seviyesinde neredeyse zorunludur. Notlar hamle sayılmaz ve sayacı başlatmaz.",
+      "Kontrol edin. Oyun sırasında hiçbir şey işaretlenmez; ikinci bir göz istediğinizde Kontrol et'e basın ve kuralı çiğneyen her kare — dizide tekrarlanan rakam, toplamı artık mümkün olmayan dizi — siyah-beyaz ters çevrilir. Sonraki her değişiklik işaretleri siler.",
+      "Hataları düzeltin. Sil seçili kareyi boşaltır, Geri al son hamlelerinizi tek tek geri alır ve klavyeniz varsa ok tuşları imleci tablo üzerinde, ipucu ve siyah kareleri atlayarak gezdirir.",
+      "Tabloyu tamamlayın. Tüm beyaz kareler dolduğunda ve her dizi ipucuna ulaştığında bulmaca çözülür. Sayaç ilk rakamınızla başlar, tablo oynadıkça kaydedilir — tarayıcıyı kapatın, kaldığınız yerden devam edin."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 ve sonrası)",
+        "status": "yes",
+        "note": "Yerleşik tarayıcı oyunun tamamını çalıştırır; 5.13.7 veya daha yeni yazılım gerekir. 6×6 tablo 6,8 inçlik ekranda bile rahat bir dokunma boyutu sunar."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "10,2 inçlik ekran, Zor seviyesindeki 8×8 tabloyu bile ipucu rakamlarıyla birlikte rahatça gösterir."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Yeni Paperwhite'lerle aynı tarayıcı motoru — oyun tasarım gereği siyah-beyaz kalır."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma ve benzerleri)",
+        "status": "yes",
+        "note": "Tam Chromium tarayıcı, e-ink'te en akıcı deneyim; eşleştirilmiş bir klavyeyle ok tuşları, rakamlar ve N, U, C kısayolları elinizin altında."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage ve benzerleri)",
+        "status": "limited",
+        "note": "Yerleşik tarayıcı eskidir ve bulmacayı her modelde veya yazılım sürümünde çalıştırmayabilir."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Resmi tarayıcı uygulaması yok; üçüncü taraf çözümler tabletin jailbreak'ini gerektirir."
+      },
+      {
+        "device": "Eski Kindle'ler (deneysel tarayıcı)",
+        "status": "no",
+        "note": "2016 öncesi deneysel tarayıcılar modern JavaScript'i çalıştıramaz — sayfa okunabilir, ancak oyun başlamaz."
+      }
+    ]
+  },
+  "whyEInk": "Kakuro bir refleks değil, düşünme bulmacasıdır: burada hiçbir şey yanıp sönmez, canlanmaz ya da tablonun arkasında yeniden çizilmez. Yalnızca dokunduğunuz kare değişir; böylece e-ink ekran basılı kâğıt gibi davranır — gün ışığında uzun oturumlar için rahattır ve pil tüketimi neredeyse sıfırdır.",
+  "faq": [
+    {
+      "q": "Gerçekten ücretsiz mi?",
+      "a": "Evet. Tüm Kakuro'lar ücretsizdir; hesap, ödeme duvarı ve reklam yoktur. Tablo başladığınız anda cihazınızda üretilir, dolayısıyla satın alınacak bir bulmaca paketi ve kaydolacak bir şey yoktur — site Inkme ailesinin bir parçasıdır ve ana sitedeki ücretsiz e-okuyucu araçlarıyla birlikte yaşatılır."
+    },
+    {
+      "q": "Kindle Paperwhite'imde çalışır mı?",
+      "a": "Paperwhite'iniz 2021 veya sonrası bir modelse ve yazılımı 5.13.7 ya da daha yeniyse evet — yerleşik tarayıcıyı açın, adresi yazın ve oynamaya başlayın. Erken deneysel tarayıcılı daha eski Paperwhite'ler bu sayfayı metin olarak gösterir, ancak bulmacanın kendisini çalıştıramaz."
+    },
+    {
+      "q": "Kindle'ime jailbreak yapmam gerekir mi?",
+      "a": "Hayır. Oyun tamamen Kindle'inizin yerleşik web tarayıcısında çalışır. Yüklenecek bir uygulama, uygulanacak bir yama ya da riske atılacak bir garanti yoktur — bir web sitesi açmak Kindle için son derece olağandır. Cihazınız bir web sayfası yükleyebiliyorsa bu oyunu da yükler."
+    },
+    {
+      "q": "Çevrimdışı oynayabilir miyim?",
+      "a": "Sayfayı ilk açtığınızda internet bağlantısı gerekir, çünkü site indirilebilir bir uygulama olarak değil, normal bir web sayfası olarak sunulur. Yüklendikten sonra bulmaca cihazınızda üretilir ve denetlenir — ancak e-okuyucu tarayıcıları çevrimdışı kullanım için tasarlanmamıştır, bu yüzden başlarken bağlantıda olmayı hesaba katın."
+    }
+  ],
+  "cta": {
+    "label": "Kakuro'yu sevdiniz mi? Herhangi bir web makalesini EPUB'a çevirip Kindle'ınızda okuyun — e-ink.me'de ücretsiz araçlar",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "sudoku",
+      "nonogram",
+      "2048",
+      "minesweeper"
+    ]
+  }
+}
