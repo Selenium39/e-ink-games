@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi para Kindle e E-Ink — grátis, sem downloads",
+    "description": "Jogue Reversi grátis no navegador do seu Kindle, BOOX ou Kobo. Sem download nem instalação — vire os discos contra o computador em três níveis de dificuldade."
+  },
+  "h1": "Reversi para Kindle e E-Ink — grátis, sem downloads",
+  "tagline": "O Reversi clássico que roda direto no navegador do seu Kindle Paperwhite, Scribe ou BOOX — vença um oponente controlado pelo computador em três níveis de dificuldade, sem nada para baixar.",
+  "howToPlay": {
+    "steps": [
+      "Escolha uma dificuldade. Fácil busca a maior virada de discos e às vezes joga no aleatório, por isso está ali para ser vencido. Médio avalia cada casa pela posição e vai atrás de cantos e bordas. Difícil calcula três jogadas à frente — a dele, a sua resposta, a próxima dele — e joga a posição que sai melhor. Mudar a dificuldade inicia uma nova partida.",
+      "Você joga de pretas e move primeiro. Dois discos pretos e dois brancos começam no centro do tabuleiro 8×8. Toque em uma casa para colocar um disco; as casas em que a jogada é legal são marcadas com um ponto pequeno. O botão Dicas, abaixo do tabuleiro, liga e desliga esses pontos.",
+      "Vire discos em todas as direções. Cada disco branco preso em linha reta — na horizontal, na vertical ou na diagonal — entre o seu novo disco e outro disco preto fica preto. Uma única jogada pode virar uma dúzia de discos ou mais.",
+      "Leia o placar. Os marcadores acima do tabuleiro mostram a contagem de discos de cada lado e de quem é a vez, com o cronômetro e o seu número de jogadas ao lado. Se um lado não tiver jogada legal, a vez dele é passada automaticamente e um aviso diz quem ficou de fora.",
+      "Use o teclado se preferir. As setas movem uma moldura grossa de casa em casa, Enter ou Espaço coloca um disco na casa emoldurada, U desfaz a última rodada, H liga ou desliga os pontos e N inicia uma nova partida.",
+      "Desfaça uma rodada inteira. Um toque em Desfazer remove a sua última jogada junto com a resposta do computador, então um toque errado nunca custa mais do que uma vez.",
+      "Preencha o tabuleiro para terminar. Quando nenhum dos lados puder mover, a partida acaba e vence o lado com mais discos — o painel de resultado mostra a contagem final, o seu tempo e as suas jogadas. Partidas em andamento ficam salvas neste dispositivo, então você pode fechar o navegador e voltar ao mesmo tabuleiro."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "O navegador integrado executa o jogo completo; requer firmware 5.13.7 ou mais recente. O tabuleiro 8×8 ocupa toda a largura da tela, então cada casa é um alvo grande para tocar."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "A tela de 10,2 polegadas torna o tabuleiro grande o bastante para jogar com conforto com o dedo ou com a caneta."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "O mesmo motor de navegador dos Paperwhite recentes; os discos são desenhados em preto e branco puro, então nada depende de cor."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Navegador Chromium completo, a experiência e-ink mais fluida; um teclado pareado move o cursor com as setas."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "O navegador integrado é antigo e pode não executar o jogo em todos os modelos ou versões de firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Não tem aplicativo de navegador oficial; as opções de terceiros exigem fazer jailbreak no tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Os navegadores experimentais anteriores a 2016 não conseguem executar JavaScript moderno — esta página continua legível, mas o jogo não inicia."
+      }
+    ]
+  },
+  "whyEInk": "Reversi é um jogo de discos parados, e a e-ink é uma tela feita para imagens paradas. Aqui nada se anima: uma jogada redesenha só as casas que mudaram, e o resto do tabuleiro fica tão calmo como papel impresso. Os discos pretos são maciços e os brancos são desenhados em contorno, então a posição se lê com clareza em preto e branco puro, mesmo sob a luz direta do sol.",
+  "faq": [
+    {
+      "q": "É grátis mesmo?",
+      "a": "Sim. Cada partida de Reversi é grátis, sem conta, sem paywall e sem anúncios. O site pertence à família Inkme e é mantido junto com as ferramentas gratuitas para e-readers do site principal, então não há nada para comprar nem nada para registrar."
+    },
+    {
+      "q": "Funciona no meu Kindle?",
+      "a": "Se você tem um Kindle de 2021 ou posterior — Paperwhite, Scribe ou Colorsoft — com firmware 5.13.7 ou mais recente, sim. Abra o navegador integrado, carregue esta página e comece a jogar. Os Kindles antigos com o primeiro navegador experimental conseguem exibir esta página como texto, mas não conseguem executar o jogo."
+    },
+    {
+      "q": "Preciso fazer jailbreak no meu Kindle?",
+      "a": "Não. O jogo funciona inteiramente no navegador web que o seu Kindle já traz de fábrica. Não há aplicativo para instalar, nenhum truque para aplicar e nada muda na sua garantia — se o dispositivo consegue abrir uma página web, ele consegue jogar."
+    },
+    {
+      "q": "Posso jogar offline?",
+      "a": "Você precisa de conexão com a internet na primeira vez em que esta página carrega, porque o site é entregue como uma página web comum e não como um aplicativo para baixar. Depois de carregada, o jogo roda no próprio dispositivo e uma partida em andamento fica salva ali entre as visitas."
+    }
+  ],
+  "cta": {
+    "label": "Gostando do Reversi? Transforme qualquer artigo da web em um EPUB e leia no seu Kindle — ferramentas grátis em e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

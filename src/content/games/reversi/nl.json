@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi voor Kindle en e-ink — gratis, zonder download",
+    "description": "Speel gratis Reversi in je browser op Kindle, BOOX of Kobo. Geen download, geen installatie — draai schijven tegen de computer op drie niveaus."
+  },
+  "h1": "Reversi voor Kindle en e-ink — gratis, zonder download",
+  "tagline": "Klassieke Reversi die rechtstreeks draait in de browser van je Kindle Paperwhite, Scribe of BOOX — versla een computertegenstander op drie moeilijkheidsgraden, zonder iets te downloaden.",
+  "howToPlay": {
+    "steps": [
+      "Kies een moeilijkheidsgraad. Makkelijk jaagt op de grootste omslag en zet soms willekeurig, dus er valt van te winnen. Gemiddeld weegt elk vak op positie en gaat voor hoeken en randen. Moeilijk zoekt drie zetten diep — zijn zet, jouw antwoord, zijn volgende zet — en speelt de stand die er het beste uitkomt. Wisselen van moeilijkheidsgraad begint een nieuw spel.",
+      "Jij bent zwart en begint. Twee zwarte en twee witte schijven staan in het midden van het 8×8-bord. Tik op een vak om er een schijf te plaatsen; de vakken waar een zet mag, zijn gemarkeerd met een klein puntje. Met de knop Tip onder het bord zet je die puntjes aan en uit.",
+      "Draai schijven in alle richtingen om. Elke witte schijf die op een rechte lijn — horizontaal, verticaal of diagonaal — tussen je nieuwe schijf en een andere zwarte schijf gevangen zit, wordt zwart. Eén zet kan een dozijn schijven of meer doen omslaan.",
+      "Lees de stand. De badges boven het bord tonen het aantal schijven per kant en wie aan zet is, met de timer en je zettenaantal ernaast. Heeft een kant geen geldige zet, dan wordt die beurt automatisch overgeslagen en meldt een bericht wie moest passen.",
+      "Gebruik het toetsenbord als je wilt. De pijltjestoetsen verplaatsen een dik kader van vak naar vak, Enter of spatie plaatst een schijf op het omkaderde vak, U neemt de laatste ronde terug, H zet de puntjes aan of uit en N begint een nieuw spel.",
+      "Maak een hele ronde ongedaan. Eén tik op Ongedaan maken haalt je laatste zet samen met het antwoord van de computer weg, zodat een mis-tik nooit meer dan een beurt kost.",
+      "Vul het bord om te finishen. Kunnen geen van beide kanten meer zetten, dan eindigt het spel en wint de kant met meer schijven — het resultaatpaneel toont de eindstand, je tijd en je zetten. Spellen die bezig zijn worden op dit apparaat bewaard, dus je kunt de browser sluiten en terugkeren naar hetzelfde bord."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "De ingebouwde browser draait het hele spel; firmware 5.13.7 of nieuwer nodig. Het 8×8-bord vult de breedte van het scherm, zodat elk vak een groot tikdoel is."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Het 10,2-inch scherm maakt het bord groot genoeg om comfortabel met een vinger of de stylus te spelen."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Zelfde browserengine als recente Paperwhites; schijven zijn in puur zwart-wit getekend, dus niets hangt van kleur af."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Volledige Chromium-browser, de soepelste e-inkervaring; een gekoppeld toetsenbord stuurt de cursor met de pijltjestoetsen."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "De ingebouwde browser is verouderd en draait het spel mogelijk niet op elk model of elke firmwareversie."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Geen officiële browserapp; oplossingen van derden vereisen een jailbreak van de tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Experimentele browsers van vóór 2016 kunnen geen modern JavaScript aan — deze pagina blijft leesbaar, maar het spel start niet."
+      }
+    ]
+  },
+  "whyEInk": "Reversi is een spel van stille schijven, en e-ink is gemaakt voor stille beelden. Niets beweegt: een zet tekent alleen de vakken opnieuw die veranderden, en de rest van het bord blijft zo rustig als gedrukt papier. Zwarte schijven zijn gevuld en witte schijven worden als omtrek getekend, zodat de stand in puur zwart-wit duidelijk leesbaar is, ook in direct zonlicht.",
+  "faq": [
+    {
+      "q": "Is het echt gratis?",
+      "a": "Ja. Elke partij Reversi is gratis, zonder account, zonder betaalmuur en zonder advertenties. De site hoort bij de Inkme-familie en draait mee met de gratis e-readertools van de hoofdsite, dus er valt niets te kopen en nergens aan te melden."
+    },
+    {
+      "q": "Werkt het op mijn Kindle?",
+      "a": "Heb je een Kindle van 2021 of nieuwer — Paperwhite, Scribe of Colorsoft — met firmware 5.13.7 of nieuwer, dan: ja. Open de ingebouwde browser, laad deze pagina en begin te spelen. Oudere Kindles met de vroege experimentele browser kunnen deze pagina als tekst tonen, maar kunnen het spel niet draaien."
+    },
+    {
+      "q": "Moet ik mijn Kindle jailbreaken?",
+      "a": "Nee. Het spel draait volledig in de webbrowser die je Kindle al heeft. Er is geen app te sideloaden, geen truc toe te passen en er verandert niets aan je garantie — als het apparaat een webpagina kan openen, kan het spelen."
+    },
+    {
+      "q": "Kan ik offline spelen?",
+      "a": "De eerste keer dat deze pagina laadt heb je een internetverbinding nodig, want de site wordt geleverd als gewone webpagina en niet als downloadbare app. Eenmaal geladen draait het spel op het apparaat zelf en een lopend spel wordt daar tussen bezoeken bewaard."
+    }
+  ],
+  "cta": {
+    "label": "Plezier met Reversi? Maak van elk webartikel een EPUB en lees het op je Kindle — gratis tools op e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

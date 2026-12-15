@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi for Kindle & E-Ink — Free, No Download",
+    "description": "Play free Reversi in your browser on Kindle, BOOX or Kobo e-ink screens. No download, no install — flip discs against a computer at three levels."
+  },
+  "h1": "Reversi for Kindle & E-Ink — Free, No Download",
+  "tagline": "Classic Reversi that runs right in your Kindle Paperwhite, Scribe or BOOX browser — out-think a computer opponent at three difficulty levels, with nothing to download.",
+  "howToPlay": {
+    "steps": [
+      "Pick a difficulty. Easy plays for the biggest flip and sometimes at random, so it is there to be beaten. Medium weighs every square by position and goes for corners and edges. Hard searches three moves deep — its move, your reply, its next move — and plays the position that comes out best. Changing difficulty starts a new game.",
+      "You are black and move first. Two black and two white discs start in the centre of the 8×8 board. Tap a square to place a disc on it; the squares where a move is legal are marked with a small dot. The Hints button under the board turns those dots on and off.",
+      "Flip discs in every direction. Each white disc caught in a straight line — across, down or diagonally — between your new disc and another black disc turns black. One move can swing a dozen discs or more.",
+      "Read the score. The badges above the board show the disc count for each side and whose turn it is, with the timer and your move count beside them. If a side has no legal move, its turn is passed automatically and a notice says who had to sit out.",
+      "Use the keyboard if you prefer. Arrow keys move a bold frame from square to square, Enter or Space places a disc on the framed square, U takes back the last round, H toggles the dots and N starts a new game.",
+      "Undo a whole round. One tap on Undo removes your last move together with the computer's answer, so a mis-tap never costs more than a turn.",
+      "Fill the board to finish. When neither side can move, the game ends and the side with more discs wins — the result panel shows the final count, your time and your moves. Games in progress are saved on this device, so you can close the browser and come back to the same board."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "The built-in browser runs the full game; needs firmware 5.13.7 or newer. The 8×8 board fills the width of the screen, so every square is a large tap target."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "The 10.2-inch screen makes the board big enough to play comfortably with a finger or the stylus."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Same browser engine as recent Paperwhites; discs are drawn in pure black and white, so nothing depends on colour."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Full Chromium browser, the smoothest e-ink experience; a paired keyboard drives the cursor with the arrow keys."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "The built-in browser is dated and may not run the game on every model or firmware version."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No official browser app; third-party options require jailbreaking the tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Pre-2016 experimental browsers can't run modern JavaScript — this page stays readable, but the game won't start."
+      }
+    ]
+  },
+  "whyEInk": "Reversi is a game of still discs, and e-ink is built for still images. Nothing animates: a move redraws only the squares that changed, and the rest of the board stays as calm as printed paper. Black discs are solid and white discs are drawn as outlines, so the position reads clearly in pure black and white, in direct sunlight too.",
+  "faq": [
+    {
+      "q": "Is it really free?",
+      "a": "Yes. Every game of Reversi is free to play with no account, no paywall and no ads. The site is part of the Inkme family and is kept running alongside the free e-reader tools on the main site, so there is nothing to buy and nothing to sign up for."
+    },
+    {
+      "q": "Does it work on my Kindle?",
+      "a": "If your Kindle is a 2021 or later model — Paperwhite, Scribe or Colorsoft — on firmware 5.13.7 or newer, yes. Open the built-in browser, load this page and start playing. Older Kindles with the early experimental browser can show this page as text, but they cannot run the game."
+    },
+    {
+      "q": "Do I need to jailbreak my Kindle?",
+      "a": "No. The game runs entirely in the web browser your Kindle already has. There is no app to sideload, no hack to apply and nothing about your warranty that changes — if the device can open a web page, it can play."
+    },
+    {
+      "q": "Can I play offline?",
+      "a": "You need an internet connection the first time this page loads, because the site is delivered as an ordinary web page rather than a downloadable app. Once loaded, the game runs on the device itself and a game in progress is saved there between visits."
+    }
+  ],
+  "cta": {
+    "label": "Enjoying Reversi? Turn any web article into an EPUB and read it on your Kindle — free tools at e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi per Kindle e lettori e-ink — gratis, senza download",
+    "description": "Gioca gratis a Reversi nel browser del tuo Kindle, BOOX o Kobo. Nessun download, nessuna installazione — ribalta i dischi contro il computer a tre livelli."
+  },
+  "h1": "Reversi per Kindle e lettori e-ink — gratis, senza download",
+  "tagline": "Il Reversi classico che gira direttamente nel browser del tuo Kindle Paperwhite, Scribe o BOOX — batti un avversario computer a tre livelli di difficoltà, senza nulla da scaricare.",
+  "howToPlay": {
+    "steps": [
+      "Scegli una difficoltà. Facile va a caccia del maggior numero di dischi ribaltati e ogni tanto gioca a caso, così è lì per essere battuto. Medio valuta ogni casella in base alla posizione e punta ad angoli e bordi. Difficile calcola tre mosse in avanti — la sua mossa, la tua risposta, la sua mossa successiva — e gioca la posizione che ne esce migliore. Cambiare difficoltà avvia una nuova partita.",
+      "Giochi col nero e muovi per primo. Due dischi neri e due bianchi partono al centro della tavola 8×8. Tocca una casella per posarci un disco; le caselle in cui la mossa è legale sono segnate da un puntino. Il pulsante Suggerimenti, sotto la tavola, accende e spegne quei puntini.",
+      "Ribalta i dischi in ogni direzione. Ogni disco bianco intrappolato in linea retta — in orizzontale, in verticale o in diagonale — tra il tuo nuovo disco e un altro disco nero diventa nero. Una sola mossa può far girare una dozzina di dischi o più.",
+      "Leggi il punteggio. I contatori sopra la tavola mostrano il numero di dischi di ciascun lato e di chi è il turno, con il cronometro e il tuo numero di mosse accanto. Se un lato non ha mosse legali, il turno passa automaticamente e un avviso dice chi ha dovuto saltare.",
+      "Usa la tastiera se preferisci. Le frecce spostano una cornice spessa di casella in casella, Invio o Spazio posa un disco sulla casella incorniciata, U annulla l'ultimo giro, H accende o spegne i puntini e N inizia una nuova partita.",
+      "Annulla un giro intero. Un tocco su Annulla toglie la tua ultima mossa insieme alla risposta del computer, così un tocco sbagliato non costa mai più di un turno.",
+      "Riempi la tavola per finire. Quando nessuno dei due lati può muovere, la partita finisce e vince chi ha più dischi — il pannello del risultato mostra il conteggio finale, il tuo tempo e le tue mosse. Le partite in corso vengono salvate su questo dispositivo, così puoi chiudere il browser e ritrovare la stessa tavola."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "Il browser integrato esegue l'intero gioco; serve il firmware 5.13.7 o successivo. La tavola 8×8 occupa tutta la larghezza dello schermo, quindi ogni casella è un bersaglio facile da toccare."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Lo schermo da 10,2 pollici rende la tavola grande abbastanza per giocare comodamente col dito o con la penna."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Stesso motore del browser dei Paperwhite recenti; i dischi sono disegnati in bianco e nero puro, quindi nulla dipende dal colore."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Browser Chromium completo, l'esperienza e-ink più fluida; una tastiera collegata guida il cursore con le frecce."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "Il browser integrato è datato e potrebbe non eseguire il gioco su ogni modello o versione di firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Nessuna app browser ufficiale; le alternative di terze parti richiedono il jailbreak del tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "I browser sperimentali precedenti al 2016 non eseguono JavaScript moderno — questa pagina resta leggibile, ma il gioco non si avvia."
+      }
+    ]
+  },
+  "whyEInk": "Il Reversi è un gioco di dischi fermi e l'e-ink è uno schermo fatto per le immagini ferme. Qui non si anima nulla: una mossa ridisegna solo le caselle che sono cambiate, e il resto della tavola resta calmo come carta stampata. I dischi neri sono pieni e i bianchi sono disegnati come contorni, così la posizione si legge con chiarezza in bianco e nero puro, anche alla luce diretta del sole.",
+  "faq": [
+    {
+      "q": "È davvero gratis?",
+      "a": "Sì. Ogni partita a Reversi è gratuita, senza account, senza paywall e senza pubblicità. Il sito fa parte della famiglia Inkme e vive insieme agli strumenti gratuiti per e-reader del sito principale: non c'è nulla da comprare e nulla a cui iscriversi."
+    },
+    {
+      "q": "Funziona sul mio Kindle?",
+      "a": "Se il tuo Kindle è un modello del 2021 o successivo — Paperwhite, Scribe o Colorsoft — con firmware 5.13.7 o più recente, sì. Apri il browser integrato, carica questa pagina e inizia a giocare. I Kindle più vecchi con il primo browser sperimentale mostrano questa pagina come testo, ma non riescono a far girare il gioco."
+    },
+    {
+      "q": "Devo fare il jailbreak del mio Kindle?",
+      "a": "No. Il gioco gira interamente nel browser web che il tuo Kindle ha già. Non c'è nessuna app da caricare lateralmente, nessun hack da applicare e nulla che cambi la garanzia: se il dispositivo può aprire una pagina web, può giocare."
+    },
+    {
+      "q": "Posso giocare offline?",
+      "a": "Serve una connessione la prima volta che questa pagina si carica, perché il sito viene fornito come una comune pagina web e non come un'app da scaricare. Una volta caricata, il gioco gira sul dispositivo stesso e una partita in corso resta salvata lì tra una visita e l'altra."
+    }
+  ],
+  "cta": {
+    "label": "Ti piace il Reversi? Trasforma qualsiasi articolo web in un EPUB e leggilo sul tuo Kindle — strumenti gratuiti su e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

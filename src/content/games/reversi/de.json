@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi für Kindle & E-Ink — kostenlos, ohne Download",
+    "description": "Spiele kostenlos Reversi im Browser auf Kindle, BOOX oder Kobo. Ohne Download, ohne Installation — schlage einen Computer in drei Schwierigkeitsstufen."
+  },
+  "h1": "Reversi für Kindle & E-Ink — kostenlos, ohne Download",
+  "tagline": "Klassisches Reversi, direkt im Browser deines Kindle Paperwhite, Scribe oder BOOX — hol dir gegen einen Computergegner in drei Schwierigkeitsstufen die Mehrheit der Scheiben, ohne etwas herunterzuladen.",
+  "howToPlay": {
+    "steps": [
+      "Wähle einen Schwierigkeitsgrad. Leicht spielt auf die größte Ausbeute an gedrehten Scheiben und manchmal zufällig, damit du es schlagen kannst. Mittel bewertet jedes Feld nach seiner Position und geht auf Ecken und Ränder. Schwer rechnet drei Züge voraus — seinen Zug, deine Antwort, seinen nächsten Zug — und spielt die Stellung, die dabei am besten abschneidet. Ein Wechsel des Schwierigkeitsgrads startet eine neue Partie.",
+      "Du spielst Schwarz und ziehst zuerst. Zwei schwarze und zwei weiße Scheiben liegen zu Beginn in der Mitte des 8×8-Bretts. Tippe auf ein Feld, um eine Scheibe zu setzen; die Felder, auf denen ein Zug erlaubt ist, sind mit einem kleinen Punkt markiert. Die Schaltfläche Hinweise unter dem Brett schaltet diese Punkte ein und aus.",
+      "Drehe Scheiben in alle Richtungen. Jede weiße Scheibe, die in einer geraden Linie — waagerecht, senkrecht oder diagonal — zwischen deiner neuen Scheibe und einer weiteren schwarzen Scheibe eingeschlossen ist, wird schwarz. Ein einzelner Zug kann ein Dutzend Scheiben oder mehr umdrehen.",
+      "Lies den Spielstand. Die Anzeigen über dem Brett zeigen die Scheibenzahl beider Seiten und wer am Zug ist, daneben stehen die Zeit und deine Zugzahl. Hat eine Seite keinen gültigen Zug, wird sie automatisch übersprungen und ein Hinweis sagt dir, wer aussetzen musste.",
+      "Nutze die Tastatur, wenn du magst. Die Pfeiltasten bewegen einen fetten Rahmen Feld für Feld, Enter oder die Leertaste setzt eine Scheibe auf das umrahmte Feld, U nimmt die letzte Runde zurück, H schaltet die Punkte um und N startet eine neue Partie.",
+      "Nimm eine ganze Runde zurück. Ein Tipp auf Zurück entfernt deinen letzten Zug zusammen mit der Antwort des Computers — ein Fehltipp kostet so nie mehr als einen Zug.",
+      "Füll das Brett bis zum Ende. Wenn keine Seite mehr ziehen kann, endet die Partie und die Seite mit mehr Scheiben gewinnt — das Ergebnisfeld zeigt die Endzahl, deine Zeit und deine Züge. Laufende Partien werden auf diesem Gerät gespeichert, du kannst den Browser also schließen und an derselben Stellung weiterspielen."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "Der integrierte Browser führt das komplette Spiel aus; benötigt Firmware 5.13.7 oder neuer. Das 8×8-Brett füllt die Breite des Bildschirms, sodass jedes Feld ein großes Tippziel ist."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Das 10,2-Zoll-Display macht das Brett groß genug, um bequem mit dem Finger oder dem Stift zu spielen."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Gleiche Browser-Engine wie aktuelle Paperwhites; die Scheiben werden in reinem Schwarz und Weiß gezeichnet, nichts hängt von Farbe ab."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Vollständiger Chromium-Browser, das flüssigste E-Ink-Erlebnis; eine gekoppelte Tastatur steuert den Cursor mit den Pfeiltasten."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "Der integrierte Browser ist veraltet und führt das Spiel je nach Modell oder Firmware-Version möglicherweise nicht aus."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Keine offizielle Browser-App; Alternativen aus dem Netz erfordern einen Jailbreak des Tablets."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Experimentelle Browser vor 2016 können modernes JavaScript nicht ausführen — diese Seite bleibt lesbar, aber das Spiel startet nicht."
+      }
+    ]
+  },
+  "whyEInk": "Reversi ist ein Spiel aus stillen Scheiben, und E-Ink ist für stille Bilder gebaut. Nichts bewegt sich: Ein Zug zeichnet nur die Felder neu, die sich verändert haben, und der Rest des Bretts bleibt so ruhig wie bedrucktes Papier. Schwarze Scheiben sind gefüllt, weiße als Umriss gezeichnet, sodass die Stellung in reinem Schwarz-Weiß und auch im direkten Sonnenlicht klar lesbar bleibt.",
+  "faq": [
+    {
+      "q": "Ist es wirklich kostenlos?",
+      "a": "Ja. Jede Partie Reversi ist kostenlos, ohne Konto, ohne Paywall und ohne Werbung. Die Seite gehört zur Inkme-Familie und wird zusammen mit den kostenlosen E-Reader-Werkzeugen der Hauptseite betrieben — es gibt nichts zu kaufen und nichts, wofür man sich anmelden müsste."
+    },
+    {
+      "q": "Läuft es auf meinem Kindle?",
+      "a": "Wenn du einen Kindle ab 2021 hast — Paperwhite, Scribe oder Colorsoft — mit Firmware 5.13.7 oder neuer, ja. Öffne den integrierten Browser, lade diese Seite und leg los. Ältere Kindles mit dem frühen experimentellen Browser können diese Seite als Text anzeigen, das Spiel aber nicht ausführen."
+    },
+    {
+      "q": "Muss ich meinen Kindle jailbreaken?",
+      "a": "Nein. Das Spiel läuft vollständig im Webbrowser, den dein Kindle bereits hat. Es gibt keine App zum Sideloaden, keinen Hack anzuwenden, und an deiner Garantie ändert sich nichts — wenn das Gerät eine Webseite öffnen kann, kann es spielen."
+    },
+    {
+      "q": "Kann ich offline spielen?",
+      "a": "Beim ersten Laden brauchst du eine Internetverbindung, weil die Seite als gewöhnliche Webseite ausgeliefert wird und nicht als herunterladbare App. Danach läuft das Spiel auf dem Gerät selbst, und eine laufende Partie wird dort zwischen den Besuchen gespeichert."
+    }
+  ],
+  "cta": {
+    "label": "Spaß an Reversi? Verwandle jeden Webartikel in ein EPUB und lies ihn auf deinem Kindle — kostenlose Tools auf e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

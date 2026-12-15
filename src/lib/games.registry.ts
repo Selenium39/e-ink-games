@@ -138,6 +138,32 @@ export const GAMES: readonly GameMeta[] = [
     }
   },
   {
+    "slug": "reversi",
+    "title": "Reversi",
+    "category": "board",
+    "difficulties": [
+      "easy",
+      "medium",
+      "hard"
+    ],
+    "engineFeatures": [
+      "grid",
+      "timer",
+      "undo",
+      "hints"
+    ],
+    "seeded": false,
+    "seo": {
+      "keywordsHint": [
+        "reversi for kindle",
+        "e ink reversi",
+        "reversi online free",
+        "board games for kindle no download"
+      ],
+      "videoGameGenre": "Board"
+    }
+  },
+  {
     "slug": "solitaire",
     "title": "Solitaire",
     "category": "puzzle",

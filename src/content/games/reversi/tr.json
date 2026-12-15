@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kindle ve e-mürekkep için Reversi — ücretsiz, indirme yok",
+    "description": "Reversi'yi Kindle, BOOX veya Kobo tarayıcınızda ücretsiz oynayın. İndirme ve kurulum yok — üç seviyede bilgisayara karşı diskleri çevirin."
+  },
+  "h1": "Kindle ve e-mürekkep için Reversi — ücretsiz, indirme yok",
+  "tagline": "Klasik Reversi, Kindle Paperwhite, Scribe veya BOOX tarayıcınızda doğrudan çalışır — üç zorluk seviyesinde bir bilgisayarı alt edin, indirilecek hiçbir şey yok.",
+  "howToPlay": {
+    "steps": [
+      "Bir zorluk seçin. Kolay, en büyük çevirmeye oynar ve bazen rastgele hamle yapar, yani yenilmek için oradadır. Orta, her kareyi konumuna göre tartar ve köşelerle kenarlara gider. Zor, üç hamle derinliğinde arar — kendi hamlesi, sizin cevabınız, sonraki hamlesi — ve en iyi sonuç veren konumu oynar. Zorluk değiştirmek yeni bir oyun başlatır.",
+      "Siyahı siz oynarsınız ve ilk hamleyi siz yaparsınız. 8×8 tahtanın ortasında iki siyah, iki beyaz diskle başlanır. Bir disk koymak için bir kareye dokunun; hamlenin yasal olduğu kareler küçük bir noktayla işaretlenir. Tahtanın altındaki İpucu düğmesi bu noktaları açar ve kapatır.",
+      "Diskleri her yönde çevirin. Yeni diskinizle başka bir siyah diskiniz arasında düz bir hatta — yatay, dikey veya çapraz — sıkışan her beyaz disk siyaha döner. Tek hamle bir düzine disk ya da daha fazlasını çevirebilir.",
+      "Skoru okuyun. Tahtanın üstündeki rozetler her tarafın disk sayısını ve sıranın kimde olduğunu gösterir; yanlarında süre ve hamle sayınız yer alır. Bir tarafın yasal hamlesi yoksa sırası otomatik olarak geçilir ve bir bildirim kimin beklemesi gerektiğini söyler.",
+      "İsterseniz klavyeyi kullanın. Ok tuşları kalın bir çerçeveyi kareden kareye taşır, Enter veya Boşluk çerçeveli kareye disk koyar, U son turu geri alır, H noktaları açıp kapatır ve N yeni oyun başlatır.",
+      "Bir turu geri alın. Geri Al'a bir dokunuş, son hamlenizi bilgisayarın cevabıyla birlikte kaldırır; böylece yanlış bir dokunuş bir sıradan fazlasına mal olmaz.",
+      "Oyunu bitirmek için tahtayı doldurun. İki taraf da oynayamazsa oyun biter ve disk sayısı fazla olan taraf kazanır — sonuç paneli son sayımı, sürenizi ve hamlelerinizi gösterir. Devam eden oyunlar bu cihazda kaydedilir; tarayıcıyı kapatıp aynı tahtaya geri dönebilirsiniz."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "Yerleşik tarayıcı oyunun tamamını çalıştırır; 5.13.7 veya daha yeni yazılım gerekir. 8×8 tahta ekranın genişliğini doldurur, böylece her kare büyük bir dokunma hedefi olur."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "10,2 inçlik ekran, tahtayı parmakla ya da dokunmatik kalemle rahatça oynanacak kadar büyütür."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Son Paperwhite'larla aynı tarayıcı motoru; diskler saf siyah beyaz çizilir, hiçbir şey renge bağlı değildir."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Tam Chromium tarayıcısı — e-mürekkepteki en akıcı deneyim; eşleştirilmiş bir klavye imleci ok tuşlarıyla yönetir."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "Yerleşik tarayıcı eskidir ve oyunu her model ya da yazılım sürümünde çalıştırmayabilir."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Resmî tarayıcı uygulaması yok; üçüncü taraf seçenekleri tablette jailbreak gerektirir."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "2016 öncesi deneysel tarayıcılar modern JavaScript çalıştıramaz — bu sayfa okunabilir kalır ama oyun başlamaz."
+      }
+    ]
+  },
+  "whyEInk": "Reversi durgun disklerin oyunudur, e-mürekkep ise durgun görüntüler için yapılmış bir ekran. Burada hiçbir şey hareket etmez: bir hamle yalnızca değişen kareleri yeniden çizer, tahtanın geri kalanı basılı kâğıt kadar sakin kalır. Siyah diskler doludur, beyaz diskler çerçeve olarak çizilir; böylece konum saf siyah beyazda, doğrudan güneş ışığında bile net okunur.",
+  "faq": [
+    {
+      "q": "Gerçekten ücretsiz mi?",
+      "a": "Evet. Her Reversi oyunu hesap, ödeme duvarı ve reklam olmadan ücretsizdir. Site Inkme ailesinin bir parçasıdır ve ana sitedeki ücretsiz e-okuyucu araçlarıyla birlikte yürütülür; satın alınacak ve kaydolunacak bir şey yoktur."
+    },
+    {
+      "q": "Kindle'ımda çalışır mı?",
+      "a": "Kindle'ınız 2021 veya sonrası bir modelse — Paperwhite, Scribe veya Colorsoft — ve yazılımı 5.13.7 ya da daha yeniyse evet. Yerleşik tarayıcıyı açın, bu sayfayı yükleyin ve oynamaya başlayın. Erken deneysel tarayıcılı eski Kindle'lar bu sayfayı metin olarak gösterebilir ama oyunu çalıştıramaz."
+    },
+    {
+      "q": "Kindle'ımı jailbreak yapmam gerekiyor mu?",
+      "a": "Hayır. Oyun tamamen Kindle'ınızın zaten sahip olduğu web tarayıcısında çalışır. Yüklenecek bir uygulama, uygulanacak bir hack ve garantinizde değişecek bir şey yoktur — cihaz bir web sayfası açabiliyorsa oynayabilir."
+    },
+    {
+      "q": "Çevrimdışı oynayabilir miyim?",
+      "a": "Bu sayfa ilk kez yüklendiğinde internet bağlantısı gerekir, çünkü site indirilebilir bir uygulama değil sıradan bir web sayfası olarak sunulur. Yüklendikten sonra oyun cihazın kendisinde çalışır ve devam eden bir oyun ziyaretler arasında cihazda saklanır."
+    }
+  ],
+  "cta": {
+    "label": "Reversi hoşunuza gitti mi? Herhangi bir web makalesini EPUB'a çevirip Kindle'ınızda okuyun — e-ink.me'de ücretsiz araçlar",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

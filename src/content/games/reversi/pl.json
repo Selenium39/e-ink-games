@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi dla Kindle i e-ink — za darmo, bez pobierania",
+    "description": "Zagraj za darmo w Reversi w przeglądarce Kindle, BOOX lub Kobo. Bez pobierania i instalacji — odwracaj pionki przeciwko komputerowi na trzech poziomach."
+  },
+  "h1": "Reversi dla Kindle i e-ink — za darmo, bez pobierania",
+  "tagline": "Klasyczne Reversi działające prosto w przeglądarce Kindle Paperwhite, Scribe lub BOOX — przechytrz komputer na trzech poziomach trudności, bez niczego do pobrania.",
+  "howToPlay": {
+    "steps": [
+      "Wybierz poziom trudności. Łatwy gra pod największe odwrócenie i czasem strzela na oślep, więc można go pokonać. Średni ocenia każde pole według pozycji i celuje w rogi oraz brzegi. Trudny liczy trzy ruchy w przód — swój ruch, twoją odpowiedź, swój kolejny — i gra w ustawienie, które wychodzi najlepiej. Zmiana poziomu trudności zaczyna nową partię.",
+      "Grasz czarnymi i zaczynasz. Dwa czarne i dwa białe pionki stoją na środku planszy 8×8. Dotknij pola, aby położyć na nim pionek; pola, na których ruch jest legalny, są oznaczone małą kropką. Przycisk Podpowiedź pod planszą włącza i wyłącza te kropki.",
+      "Odwracaj pionki we wszystkich kierunkach. Każdy biały pionek złapany w prostej linii — w poziomie, w pionie lub na ukos — między twoim nowym pionkiem a innym czarnym pionkiem staje się czarny. Jeden ruch może odwrócić kilkanaście pionków albo więcej.",
+      "Czytaj wynik. Plakietki nad planszą pokazują liczbę pionków każdej ze stron i czyją jest kolej, a obok nich zegar i liczbę twoich ruchów. Jeśli strona nie ma legalnego ruchu, jej tura jest automatycznie pomijana, a komunikat mówi, kto musiał czekać.",
+      "Używaj klawiatury, jeśli wolisz. Strzałki przesuwają grubą ramkę pole po polu, Enter lub spacja kładzie pionek na polu w ramce, U cofa ostatnią rundę, H włącza lub wyłącza kropki, a N zaczyna nową partię.",
+      "Cofnij całą rundę. Jedno dotknięcie Cofnij usuwa twój ostatni ruch razem z odpowiedzią komputera, więc pomyłka nigdy nie kosztuje więcej niż jedna tura.",
+      "Wypełnij planszę, aby skończyć. Gdy żadna strona nie może się ruszyć, partia się kończy i wygrywa strona z większą liczbą pionków — panel wyniku pokazuje końcowy wynik, twój czas i liczbę ruchów. Partie w toku są zapisywane na tym urządzeniu, więc możesz zamknąć przeglądarkę i wrócić do tej samej planszy."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "Wbudowana przeglądarka uruchamia całą grę; wymagane oprogramowanie 5.13.7 lub nowsze. Plansza 8×8 wypełnia szerokość ekranu, więc każde pole jest dużym celem dotknięcia."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Ekran 10,2 cala sprawia, że plansza jest dość duża, by grać wygodnie palcem lub rysikiem."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Ten sam silnik przeglądarki co w nowych Paperwhite; pionki są rysowane czystą czernią i bielą, nic nie zależy od koloru."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Pełna przeglądarka Chromium, najpłynniejsze doświadczenie na e-inku; sparowana klawiatura prowadzi kursor strzałkami."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "Wbudowana przeglądarka jest przestarzała i może nie uruchomić gry na każdym modelu lub w każdej wersji oprogramowania."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Brak oficjalnej aplikacji przeglądarki; rozwiązania zewnętrzne wymagają odblokowania tabletu (jailbreak)."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Eksperymentalne przeglądarki sprzed 2016 r. nie obsłużą nowoczesnego JavaScriptu — strona pozostaje czytelna, ale gra się nie uruchomi."
+      }
+    ]
+  },
+  "whyEInk": "Reversi to gra nieruchomych pionków, a e-ink to ekran stworzony do nieruchomych obrazów. Nic się tu nie animuje: ruch przerysowuje tylko pola, które się zmieniły, a reszta planszy pozostaje tak spokojna jak druk na papierze. Czarne pionki są pełne, a białe rysowane konturem, więc pozycja czyta się wyraźnie w czerni i bieli, także w pełnym słońcu.",
+  "faq": [
+    {
+      "q": "Czy to naprawdę jest darmowe?",
+      "a": "Tak. Każda partia Reversi jest darmowa — bez konta, bez paywalla i bez reklam. Serwis należy do rodziny Inkme i działa razem z darmowymi narzędziami dla czytników w serwisie głównym, więc nie ma czego kupować ani gdzie się rejestrować."
+    },
+    {
+      "q": "Czy działa na moim Kindle?",
+      "a": "Jeśli masz Kindla z 2021 r. lub nowszego — Paperwhite, Scribe albo Colorsoft — z oprogramowaniem 5.13.7 lub nowszym, to tak. Otwórz wbudowaną przeglądarkę, wczytaj tę stronę i zacznij grać. Starsze Kindle z wczesną przeglądarką eksperymentalną wyświetlą tę stronę jako tekst, ale nie uruchomią gry."
+    },
+    {
+      "q": "Czy muszę odblokowywać Kindle (jailbreak)?",
+      "a": "Nie. Gra działa w całości w przeglądarce, którą Kindle ma już fabrycznie. Nie ma aplikacji do wgrania ręcznego ani żadnych hacków — jeśli urządzenie potrafi otworzyć stronę internetową, potrafi zagrać. Twoja gwarancja pozostaje nietknięta."
+    },
+    {
+      "q": "Czy mogę grać offline?",
+      "a": "Połączenie z internetem jest potrzebne przy pierwszym wczytaniu strony, bo witryna jest dostarczana jak zwykła strona, a nie aplikacja do pobrania. Po wczytaniu gra działa na samym urządzeniu, a partia w toku jest zapisywana lokalnie między wizytami."
+    }
+  ],
+  "cta": {
+    "label": "Podoba Ci się Reversi? Zamień dowolny artykuł z sieci w EPUB i czytaj go na Kindle — darmowe narzędzia na e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

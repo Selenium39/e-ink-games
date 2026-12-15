@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi para Kindle y E-Ink — gratis, sin descargas",
+    "description": "Juega gratis a Reversi en el navegador de tu Kindle, BOOX o Kobo. Sin descargas ni instalación: dale la vuelta a las fichas contra la computadora en tres niveles."
+  },
+  "h1": "Reversi para Kindle y E-Ink — gratis, sin descargas",
+  "tagline": "El Reversi clásico que funciona directamente en el navegador de tu Kindle Paperwhite, Scribe o BOOX — piensa más que una computadora en tres niveles de dificultad, sin nada que descargar.",
+  "howToPlay": {
+    "steps": [
+      "Elige la dificultad. Fácil busca el mayor número de fichas volteadas y a veces juega al azar, así que está para que la ganes. Medio pondera cada casilla según su posición y va a por esquinas y bordes. Difícil calcula tres jugadas por adelantado —su jugada, tu respuesta y su siguiente jugada— y elige la posición que sale mejor parada. Cambiar la dificultad inicia una partida nueva.",
+      "Juegas con las negras y mueves primero. Al empezar hay dos fichas negras y dos blancas en el centro del tablero de 8×8. Toca una casilla para colocar una ficha; las casillas donde la jugada es legal se marcan con un punto pequeño. El botón Pistas, debajo del tablero, activa y desactiva esos puntos.",
+      "Voltea fichas en todas las direcciones. Cada ficha blanca atrapada en línea recta —en horizontal, vertical o diagonal— entre tu ficha nueva y otra ficha negra se vuelve negra. Una sola jugada puede dar la vuelta a una docena de fichas o más.",
+      "Lee el marcador. Las insignias sobre el tablero muestran la cantidad de fichas de cada bando y a quién le toca, con el cronómetro y tu número de jugadas al lado. Si un bando no tiene jugada legal, su turno se salta automáticamente y un aviso dice quién tuvo que pasar.",
+      "Usa el teclado si lo prefieres. Las flechas mueven un marco grueso de casilla en casilla, Enter o Espacio coloca una ficha en la casilla enmarcada, U deshace la última ronda, H activa o desactiva los puntos y N empieza una partida nueva.",
+      "Deshaz una ronda entera. Un toque en Deshacer retira tu última jugada junto con la respuesta de la computadora, así que un toque equivocado nunca cuesta más de un turno.",
+      "Llena el tablero para terminar. Cuando ningún bando puede mover, la partida acaba y gana el bando con más fichas: el panel de resultado muestra el recuento final, tu tiempo y tus jugadas. Las partidas en curso se guardan en este dispositivo, así que puedes cerrar el navegador y volver al mismo tablero."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "El navegador integrado ejecuta el juego completo; requiere firmware 5.13.7 o más reciente. El tablero de 8×8 ocupa todo el ancho de la pantalla, así que cada casilla es un objetivo de toque grande."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "La pantalla de 10,2 pulgadas hace que el tablero sea lo bastante grande para jugar cómodamente con el dedo o el lápiz."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "El mismo motor de navegador que los Paperwhite recientes; las fichas se dibujan en blanco y negro puro, así que nada depende del color."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Navegador Chromium completo, la experiencia e-ink más fluida; un teclado emparejado mueve el cursor con las flechas."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "El navegador integrado está anticuado y puede que no ejecute el juego en todos los modelos o versiones de firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No tiene aplicación de navegador oficial; las opciones de terceros exigen hacer jailbreak a la tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Los navegadores experimentales anteriores a 2016 no pueden ejecutar JavaScript moderno: esta página se puede leer, pero el juego no arranca."
+      }
+    ]
+  },
+  "whyEInk": "El Reversi es un juego de fichas quietas y la tinta electrónica está hecha para imágenes quietas. Aquí nada se anima: una jugada solo redibuja las casillas que han cambiado y el resto del tablero queda tan tranquilo como el papel impreso. Las fichas negras son macizas y las blancas se dibujan como contornos, así que la posición se lee con claridad en blanco y negro puro, incluso a plena luz del sol.",
+  "faq": [
+    {
+      "q": "¿Es realmente gratis?",
+      "a": "Sí. Cada partida de Reversi es gratuita, sin cuenta, sin muro de pago y sin anuncios. El sitio forma parte de la familia Inkme y se mantiene junto a las herramientas gratuitas para lectores de la web principal, así que no hay nada que comprar ni nada a lo que registrarse."
+    },
+    {
+      "q": "¿Funciona en mi Kindle?",
+      "a": "Si tu Kindle es un modelo de 2021 o posterior —Paperwhite, Scribe o Colorsoft— con firmware 5.13.7 o más reciente, sí. Abre el navegador integrado, carga esta página y empieza a jugar. Los Kindle antiguos con el primer navegador experimental pueden mostrar esta página como texto, pero no ejecutar el juego."
+    },
+    {
+      "q": "¿Tengo que hacer jailbreak a mi Kindle?",
+      "a": "No. El juego funciona íntegramente en el navegador web que tu Kindle ya trae. No hay aplicación que instalar, ni truco que aplicar, ni garantía que perder: si el dispositivo puede abrir una página web, puede jugar."
+    },
+    {
+      "q": "¿Puedo jugar sin conexión?",
+      "a": "Necesitas conexión a internet la primera vez que se carga esta página, porque el sitio se entrega como una página web normal y no como una aplicación descargable. Una vez cargada, el juego se ejecuta en el propio dispositivo y la partida en curso se guarda allí entre visitas."
+    }
+  ],
+  "cta": {
+    "label": "¿Te gusta el Reversi? Convierte cualquier artículo web en un EPUB y léelo en tu Kindle — herramientas gratis en e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}

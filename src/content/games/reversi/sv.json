@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Reversi för Kindle och e-bläck — gratis, utan nedladdning",
+    "description": "Spela gratis Reversi i webbläsaren på din Kindle, BOOX eller Kobo. Ingen nedladdning, ingen installation — vänd brickor mot datorn på tre nivåer."
+  },
+  "h1": "Reversi för Kindle och e-bläck — gratis, utan nedladdning",
+  "tagline": "Klassisk Reversi som körs direkt i webbläsaren på din Kindle Paperwhite, Scribe eller BOOX — besegra en dator på tre svårighetsnivåer, utan att ladda ner något.",
+  "howToPlay": {
+    "steps": [
+      "Välj svårighetsgrad. Lätt satsar på största vändningen och spelar ibland på måfå, så den finns för att besegras. Medel väger varje ruta efter position och satsar på hörn och kanter. Svår söker tre drag djupt — sitt drag, ditt svar, sitt nästa drag — och spelar den ställning som blir bäst. Att byta svårighetsgrad startar ett nytt spel.",
+      "Du spelar svart och börjar. Två svarta och två vita brickor står i mitten av 8×8-brädet. Tryck på en ruta för att lägga en bricka där; rutorna där ett drag är lagligt markeras med en liten prick. Knappen Tips under brädet slår på och av prickarna.",
+      "Vänd brickor i alla riktningar. Varje vit bricka som fångas på en rak linje — vågrätt, lodrätt eller diagonalt — mellan din nya bricka och en annan svart bricka blir svart. Ett drag kan vända ett dussin brickor eller fler.",
+      "Läs ställningen. Märkena ovanför brädet visar antalet brickor för varje sida och vems tur det är, med timern och ditt dragantal bredvid. Om en sida saknar lagligt drag hoppas turen över automatiskt och ett meddelande säger vem som fick sitta över.",
+      "Använd tangentbordet om du vill. Piltangenterna flyttar en kraftig ram ruta för ruta, Enter eller mellanslag lägger en bricka på den inramade rutan, U tar tillbaka den senaste omgången, H slår på eller av prickarna och N startar ett nytt spel.",
+      "Ångra en hel omgång. Ett tryck på Ångra tar bort ditt senaste drag tillsammans med datorns svar, så ett feltryck kostar aldrig mer än en tur.",
+      "Fyll brädet för att avsluta. När ingen av sidorna kan dra längre avslutas spelet och sidan med flest brickor vinner — resultatpanelen visar slutställningen, din tid och dina drag. Partier som pågår sparas på den här enheten, så du kan stänga webbläsaren och komma tillbaka till samma bräde."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "Den inbyggda webbläsaren kör hela spelet; kräver firmware 5.13.7 eller nyare. 8×8-brädet fyller skärmens bredd, så varje ruta blir en stor tryckyta."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Skärmen på 10,2 tum gör brädet stort nog att spela bekvämt med finger eller penna."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Samma webbläsarmotor som nya Paperwhite; brickorna ritas i rent svart och vitt, så inget beror på färg."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Fullständig Chromium-webbläsare, den smidigaste e-bläckupplevelsen; ett ihopkopplat tangentbord styr markören med piltangenterna."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "Den inbyggda webbläsaren är föråldrad och kör kanske inte spelet på alla modeller eller firmwareversioner."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Ingen officiell webbläsarapp; tredjepartslösningar kräver att plattan jailbreakas."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Experimentella webbläsare från före 2016 kan inte köra modern JavaScript — sidan går att läsa, men spelet startar inte."
+      }
+    ]
+  },
+  "whyEInk": "Reversi är ett spel med stilla brickor, och e-bläck är en skärm gjord för stilla bilder. Ingenting animeras: ett drag ritar bara om rutorna som ändrats, och resten av brädet förblir lika lugnt som tryckt papper. Svarta brickor är fyllda och vita ritas som konturer, så ställningen läses tydligt i rent svartvitt, även i direkt solljus.",
+  "faq": [
+    {
+      "q": "Är det verkligen gratis?",
+      "a": "Ja. Varje parti Reversi är gratis, utan konto, utan betalvägg och utan reklam. Sidan hör till Inkme-familjen och drivs tillsammans med de gratis e-läsarverktygen på huvudwebbplatsen, så det finns inget att köpa och inget att registrera sig för."
+    },
+    {
+      "q": "Fungerar det på min Kindle?",
+      "a": "Har du en Kindle från 2021 eller senare — Paperwhite, Scribe eller Colorsoft — med firmware 5.13.7 eller nyare: ja. Öppna den inbyggda webbläsaren, ladda den här sidan och börja spela. Äldre Kindles med den tidiga experimentella webbläsaren kan visa sidan som text, men kan inte köra spelet."
+    },
+    {
+      "q": "Måste jag jailbreaka min Kindle?",
+      "a": "Nej. Spelet körs helt i den webbläsare din Kindle redan har. Det finns ingen app att sideloada, inget hack att applicera och ingenting med din garanti förändras — om enheten kan öppna en webbsida kan den spela."
+    },
+    {
+      "q": "Kan jag spela offline?",
+      "a": "Du behöver en internetuppkoppling första gången sidan laddas, eftersom webbplatsen levereras som en vanlig webbsida snarare än som en nedladdningsbar app. När den väl laddats körs spelet på enheten själv och ett parti som pågår sparas där mellan besöken."
+    }
+  ],
+  "cta": {
+    "label": "Gillar du Reversi? Förvandla vilken webbartikel som helst till en EPUB och läs den på din Kindle — gratis verktyg på e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "board",
+    "relatedSlugs": [
+      "tic-tac-toe",
+      "2048",
+      "minesweeper",
+      "solitaire"
+    ]
+  }
+}
