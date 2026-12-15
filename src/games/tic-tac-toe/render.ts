@@ -37,6 +37,7 @@ import {
 import { diffLabel, mergeWords, readWords } from "../_engine/i18n";
 import { createState } from "../_engine/state";
 import { load, remove, save } from "../_engine/storage";
+import { createGameSession, type GameResult } from "../../lib/track";
 import { EN_WORDS } from "./words.en";
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -167,6 +168,15 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
+
+  /** 埋点结果口径：AI 模式按玩家视角（胜/负/平局=complete）；双人模式无单一玩家视角 → complete */
+  function resultOf(s: GameState): GameResult {
+    if (s.mode === "ai") return s.winner === 1 ? "win" : s.winner === 2 ? "lose" : "complete";
+    return "complete";
+  }
 
   // ── 状态：先恢复存档（key=save1），无档才开新局（AI/easy 为默认选择）──
   let stats: Stats = { w: 0, l: 0, d: 0 };
@@ -440,6 +450,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
     if (s.mode === "ai" && s.turn === 2) return; // AI 回合（防御，正常同步流程不会停留在此）
     const next = applyMove(s, idx);
     if (next === s) return;
+    session.start({ mode: s.mode, difficulty: s.mode === "ai" ? s.difficulty : undefined }); // 首次有效落子 = 开局
     machine.commit(next);
     aiMove();
   }
@@ -474,6 +485,11 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
       // 终局检测：进入非 playing 且本局未记账 → 记战绩/清档/填面板（状态由 logic 产出）
       if (s.status !== "playing" && finishedStat === null && !resultBox.classList.contains("is-open")) {
         onFinished(s);
+        // 只在状态转换处上报：挂载时「恢复即终局」的补记账路径不经过本订阅
+        session.complete(resultOf(s), {
+          mode: s.mode,
+          difficulty: s.mode === "ai" ? s.difficulty : undefined,
+        });
       }
     });
     m.onChange(patch);
@@ -482,6 +498,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
 
   // ── 换局（模式/难度切换与 New Game 共用；直接重开，不设确认——局短成本低的决策）──
   function startNew(m: Mode, d: Difficulty): void {
+    session.restart({ mode: m, difficulty: m === "ai" ? d : undefined }); // 换局（新局/换模式/换难度）：报 restart 并重置标记
     machine = createState<GameState>(newGame({ mode: m, difficulty: d }));
     finishedStat = null;
     selected = -1;

@@ -33,6 +33,7 @@ import { createRng } from "../_engine/rng";
 import type { Rng } from "../_engine/rng";
 import { createState } from "../_engine/state";
 import { load, remove, save } from "../_engine/storage";
+import { createGameSession } from "../../lib/track";
 import { EN_WORDS } from "./words.en";
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -152,6 +153,9 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
 
   // 随机源：全部经 _engine/rng（§10.6 禁裸 Math.random）；一局长寿命 Rng 序列
   const rng: Rng = createRng(((opts && opts.seed) || Date.now()) >>> 0);
@@ -473,6 +477,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
     if (cur.won && !winDismissed) return; // 胜利面板待用户选择
     const next = move(cur, dir, rngNext);
     if (next === cur) return;
+    session.start(); // 首次有效移动 = 开局（同一局只报一次）
     // 胜场统计：本会话内 won 首次翻转才计（恢复存档不重复计）
     if (next.won && !cur.won && !winCounted) {
       winCounted = true;
@@ -484,10 +489,14 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
       persistStats();
     }
     machine.commit(next);
+    // 终局：先达成 2048 记 win、死局记 lose（同一局只报一次；commit 内 patch 已停表）
+    if (next.won && !cur.won) session.complete("win", { duration_s: seconds });
+    else if (next.over) session.complete("lose", { duration_s: seconds });
   }
 
   // ── 新局（面板/按钮共用；有进度先确认）──
   function startNew(): void {
+    session.restart(); // 局内重开/再来一局：报 restart 并重置单局标记
     machine.replace(newGame(rngNext));
     seconds = 0;
     lastSavedSec = 0;

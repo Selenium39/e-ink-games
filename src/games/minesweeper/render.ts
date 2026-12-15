@@ -33,6 +33,7 @@ import {
 import { diffLabel, mergeWords, readWords } from "../_engine/i18n";
 import { createState } from "../_engine/state";
 import { load, remove, save } from "../_engine/storage";
+import { createGameSession } from "../../lib/track";
 import { EN_WORDS } from "./words.en";
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -155,6 +156,9 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
 
   // ── 状态：先恢复存档（key：save1），无档才生成新局 ──
   let difficulty: Difficulty = "easy";
@@ -431,6 +435,10 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   function finishGame(s: GameState): void {
     finished = true;
     stopTimer();
+    session.complete(s.status === "won" ? "win" : "lose", {
+      difficulty: s.difficulty,
+      duration_s: seconds,
+    });
     remove(SLUG, "save1"); // 完局清档（下次进入开新局）
     resultTitle.textContent = s.status === "won" ? WORDS.cleared : WORDS.boom;
     resultStats.textContent =
@@ -445,6 +453,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   // ── 换局（新游戏/切难度共用；有进度先确认，防误触丢局）──
   function startNew(d: Difficulty): void {
     difficulty = d;
+    session.restart({ difficulty: d }); // 局内重开/换难度：报 restart 并重置单局标记
     machine = createState<GameState>(newGame({ difficulty: d, seed: opts ? opts.seed : undefined }));
     seconds = 0;
     lastSavedSec = 0;
@@ -488,10 +497,10 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
 
   // ── 输入：一律先过 logic，no-op（原引用）不入状态机 ──
   function commitIfChanged(next: GameState): void {
-    if (next !== machine.get()) {
-      machine.commit(next);
-      if (machine.get().placed) startTimer(); // 首交互开表
-    }
+    if (next === machine.get()) return;
+    session.start({ difficulty: difficulty }); // 首次有效操作（挖/插旗/chord）= 开局（同一局只报一次）
+    machine.commit(next);
+    if (machine.get().placed) startTimer(); // 首交互开表
   }
 
   /** 触屏/鼠标点击格子的模式语义 */

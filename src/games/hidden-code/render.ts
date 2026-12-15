@@ -44,6 +44,7 @@ import { diffLabel, mergeWords, readWords } from '../_engine/i18n';
 import { createState } from '../_engine/state';
 import type { StateMachine } from '../_engine/state';
 import { load, remove, save } from '../_engine/storage';
+import { createGameSession } from '../../lib/track';
 import { EN_WORDS } from './words.en';
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -165,6 +166,9 @@ export function mount(root: HTMLElement): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
 
   // ── 状态：先恢复存档（契约 §4.1 key：save1），无档才生成新局 ──
   let difficulty: Difficulty = 'easy';
@@ -449,7 +453,9 @@ export function mount(root: HTMLElement): void {
 
   // ── 输入：一律先过 logic，no-op（原引用）不入 undo 栈（§5.3）──
   function commitIfChanged(next: GameState): void {
-    if (next !== machine.get()) machine.commit(next);
+    if (next === machine.get()) return;
+    session.start({ difficulty: difficulty }); // 首次有效输入 = 开局（同一局只报一次）
+    machine.commit(next);
   }
 
   function inputSymbol(sym: number): void {
@@ -488,6 +494,7 @@ export function mount(root: HTMLElement): void {
     if (over || pendingDiff !== null) return;
     const next = submitGuess(machine.get());
     if (next === machine.get()) return; // 未填满 no-op（按钮已禁用，防御）
+    session.start({ difficulty: difficulty }); // 首次有效提交 = 开局（提交路径不走 commitIfChanged）
     bindMachine(createState<GameState>(next));
     persist(); // 先落档；若本击终局，finishGame 随后 remove 清档
     hrows.appendChild(buildHistoryRow(next.history[next.history.length - 1]));
@@ -515,6 +522,8 @@ export function mount(root: HTMLElement): void {
 
   function finishGame(s: GameState): void {
     over = true;
+    // 挂载时「恢复即终局」的防御路径不会误报：会话要求本局先 start 过
+    session.complete(isWon(s) ? 'win' : 'lose', { difficulty: s.difficulty });
     remove(SLUG, 'save1'); // 完局清档（下次进入开新局）
     if (!restoredOver) {
       // 战绩：胜场/平均用轮数（winRounds 只累计获胜局）
@@ -563,6 +572,7 @@ export function mount(root: HTMLElement): void {
   // ── 换局（新游戏/切难度共用；有进度先确认）──
   function startNew(d: Difficulty): void {
     difficulty = d;
+    session.restart({ difficulty: d }); // 局内重开/换难度：报 restart 并重置单局标记
     const fresh = newGame({ difficulty: d }).state;
     bindMachine(createState<GameState>(fresh));
     over = false;

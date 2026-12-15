@@ -38,6 +38,7 @@ import {
 import { mergeWords, readWords } from "../_engine/i18n";
 import { createState } from "../_engine/state";
 import { load, save } from "../_engine/storage";
+import { createGameSession } from "../../lib/track";
 import { EN_WORDS } from "./words.en";
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -149,6 +150,9 @@ export function mount(root: HTMLElement): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
 
   const today = isoDay(new Date());
   const restored = tryRestore(today);
@@ -297,6 +301,7 @@ export function mount(root: HTMLElement): void {
       openResult(s);
       if (!finished) {
         finished = true;
+        session.complete(s.status === "won" ? "win" : "lose", { mode: s.mode });
         if (s.mode === "daily") recordDailyResult(s.status === "won");
       }
     } else {
@@ -439,6 +444,7 @@ export function mount(root: HTMLElement): void {
       return;
     }
     input = "";
+    session.start({ mode: s.mode }); // 首次有效提交（猜词成立）= 开局；仅敲字母不改对局状态
     machine.commit(submitGuess(s, word));
   }
 
@@ -448,15 +454,21 @@ export function mount(root: HTMLElement): void {
     const s = machine.get();
     if (s.mode === mode && s.status === "playing") return; // 同模式进行中：不重开
     let next: GameState;
+    let fresh = false; // 是否真开了新一局（仅恢复已有 daily 局不算重开）
     if (mode === "practice") {
       next = newPracticeGame().state; // 练习局永远开新词（不恢复旧练习）
+      fresh = true;
     } else {
-      next = tryRestore(today) || newDailyGame(new Date()).state;
+      const restoredDaily = tryRestore(today);
+      fresh = restoredDaily === null;
+      next = restoredDaily || newDailyGame(new Date()).state;
     }
     input = "";
     setMsg("");
     finished = next.status !== "playing"; // 恢复已完成 daily：不重复计分
     machine.replace(next);
+    // 换局（真开新一局）才报 restart；仅回看已完成的当日 daily 局不报
+    if (fresh) session.restart({ mode: mode });
   }
 
   // ── 交互绑定（click + keydown；禁 Pointer Events，§6）──

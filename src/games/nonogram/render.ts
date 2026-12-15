@@ -33,6 +33,7 @@ import { diffLabel, mergeWords, readWords } from '../_engine/i18n';
 import { createState } from '../_engine/state';
 import { load, remove, save } from '../_engine/storage';
 import { seedFromDate } from '../_engine/rng';
+import { createGameSession } from '../../lib/track';
 import { EN_WORDS } from './words.en';
 
 /** 与 index.ts 的 SLUG 保持一致 */
@@ -172,6 +173,14 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   WORDS = mergeWords(EN_WORDS, readWords(root)); // 本地化词表（缺键英文兜底）
 
   injectCss();
+
+  // 埋点单局会话（同一局 start/complete 只报一次；restart 重置标记）
+  const session = createGameSession(SLUG);
+
+  /** 埋点模式口径：Daily 入口（seed 非空）vs 普通随机局 */
+  function modeOf(s: GameState): string {
+    return s.seed !== null ? 'daily' : 'random';
+  }
 
   // ── 状态：先恢复存档（契约 §4.1 key：save1），无档才生成新局 ──
   let difficulty: Difficulty = 'easy';
@@ -527,6 +536,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   function finishGame(s: GameState): void {
     solved = true;
     stopTimer();
+    session.complete('win', { difficulty: s.difficulty, mode: modeOf(s), duration_s: seconds });
     remove(SLUG, 'save1'); // 完局清档（下次进入开新局）
     stats.solved++;
     let bestNote = '';
@@ -554,6 +564,7 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
   function startNew(d: Difficulty, dailySeed?: number): void {
     difficulty = d;
     machine = createState<GameState>(newGame({ difficulty: d, seed: dailySeed }).state);
+    session.restart({ difficulty: d, mode: modeOf(machine.get()) }); // 换局（新题/换难度/Daily）：报 restart 并重置标记
     seconds = 0;
     lastSavedSec = 0;
     solved = false;
@@ -589,7 +600,9 @@ export function mount(root: HTMLElement, opts?: { seed?: number }): void {
 
   // ── 输入：一律先过 logic；no-op（原引用）不入 undo 栈（§5.3）──
   function commitIfChanged(next: GameState): void {
-    if (next !== machine.get()) machine.commit(next);
+    if (next === machine.get()) return;
+    session.start({ difficulty: difficulty, mode: modeOf(next) }); // 首次有效标记 = 开局（同一局只报一次）
+    machine.commit(next);
   }
 
   function tapCell(idx: number): void {
