@@ -24,21 +24,44 @@ function boot(): void {
   const registry = window.EGames || (window.EGames = {});
   registry[SLUG] = { mount };
 
-  // ── 自挂载（§3.3.2）：defer 保证 DOM 已就绪；异常时序退回 DOMContentLoaded ──
-  mountAll();
+  // ── 挂载时序（§3.3.2；React #418 修复）──
+  // 根因：本 bundle 是 defer script，直开时先于 React 水合执行；boot 自挂载改写了
+  // React 拥有的 #game-root 子树，水合时服务端 HTML 与实际 DOM 不一致 → React #418，
+  // 之后只能靠 MutationObserver 兜底重挂。
+  // 修复：注册后先读 window.__egamesHydrated（GameShell useEffect 首行置位）：
+  //   - 已为真（站内导航 / 水合先于 bundle 到达）→ 立即 mountAll()；
+  //   - 未水合 → 不挂载（#game-root 子树留给 React），设 2500ms 超时兜底：超时后
+  //     游戏 UI 仍缺席（查本游戏标记类 .ms-board）才 mountAll()——React JS 在老浏览器
+  //     始终不水合时保证游戏能玩，此路径接受 #418。
+  let fallbackMounted = false;
+  if (window.__egamesHydrated === true) {
+    mountAll();
+  } else {
+    window.setTimeout(() => {
+      const roots = document.querySelectorAll('#game-root[data-game="' + SLUG + '"]');
+      let present = false;
+      for (let i = 0; i < roots.length; i++) {
+        if ((roots[i] as HTMLElement).querySelector(".ms-board")) present = true;
+      }
+      if (present) return; // React 已水合并由 GameShell 挂上，不介入
+      mountAll();
+      fallbackMounted = true;
+    }, 2500);
+  }
 
-  // ── 水合竞争防御（sudoku 打样实测的框架时序问题，沿用同款兜底）──
-  // GameShell 是 'use client' 组件且 defer bundle 先于 React 水合执行：
-  // 本 bundle 刚挂上的 UI 会在水合重建 game-root 子树时被抹掉。
-  // 兜底：观察 body 子树，发现游戏盘面缺席（且壳层容器还在）即防抖重挂。
+  // ── 水合竞争防御（保留，门控加严）──
+  // 仅当 __egamesHydrated 为真或超时兜底已触发（fallbackMounted）后才允许重挂，
+  // 避免水合前抢挂（抢挂 = 再次改写 React 拥有的子树 = #418）。
   // mount 幂等（§3.3.3），重挂 = 全新开局后的存档恢复，无副作用累积。
-  // 老浏览器无 MutationObserver 时跳过防御（渐进增强，三层增强策略）。
+  // 老浏览器无 MutationObserver 时跳过防御（渐进增强）。
+  // 标记类名按游戏改：本游戏 UI 根为 .ms-board（render.ts 定义）。
   if (typeof MutationObserver !== "undefined" && typeof document.body !== "undefined") {
     let timer: number | null = null;
     const observer = new MutationObserver(() => {
       if (timer !== null) return;
       timer = window.setTimeout(() => {
         timer = null;
+        if (!fallbackMounted && window.__egamesHydrated !== true) return;
         const roots = document.querySelectorAll('#game-root[data-game="' + SLUG + '"]');
         for (let i = 0; i < roots.length; i++) {
           const el = roots[i] as HTMLElement;

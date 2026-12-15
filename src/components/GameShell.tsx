@@ -36,6 +36,17 @@ import { useEffect } from "react";
 //   - SSR defer 已先行完成挂载（占位已被清）：什么都不做。
 // 双轨并发的双执行（慢网直开：defer 在途时本通道又注入一份）由 bundle 顶层
 // 幂等 guard 拦截（scripts/build-games.mjs 统一包裹）。
+//
+// 水合时序与 React #418 修复（2026-12）：
+// 游戏 bundle 是 <script defer>，直开时先于 React 水合执行；bundle boot 若此时自挂载，
+// 会改写 React 拥有的 #game-root 子树，水合时服务端 HTML 与实际 DOM 不一致 → React #418
+// （之后只能靠 bundle 内 MutationObserver 兜底重挂）。修复：bundle 注册后先读
+// window.__egamesHydrated——本组件 useEffect 首行置 true（= React 已接管 DOM）：
+//   - 标记为真（站内导航 / 水合先于 bundle 到达）：bundle 立即 mountAll()；
+//   - 标记未置（直开且 bundle 先到）：bundle 不挂载，由本 effect 既有通道在 entry
+//     已注册且占位仍在时 entry.mount(root)；bundle 另有 2500ms 超时兜底（React JS
+//     在老浏览器始终不水合时由 bundle 自行挂载，该路径接受 #418）。
+// bundle 的 MutationObserver 重挂同样受该标记门控，避免水合前抢挂。
 
 export interface GameShellProps {
   slug: string;
@@ -71,6 +82,10 @@ export default function GameShell({
   // 指令式挂载通道：见文件头"客户端路由挂载通道"。依赖数组仅 slug
   //（SSG 页面 locale 变化 = 不同 URL 的整页加载，不产生同组件重挂）。
   useEffect(() => {
+    // 水合标记（React #418 修复，见文件头"水合时序与 React #418 修复"）：
+    // 必须最先置位——bundle boot 读此标记决定是否立即自挂载。
+    window.__egamesHydrated = true;
+
     const root = document.getElementById("game-root");
     if (!root || root.getAttribute("data-game") !== slug) return;
 
