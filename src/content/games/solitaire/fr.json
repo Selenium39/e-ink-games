@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitaire pour Kindle et encre électronique — gratuit, sans téléchargement",
+    "description": "Jouez gratuitement au solitaire Klondike dans le navigateur de votre Kindle, BOOX ou Kobo. Sans téléchargement : des cartes en noir et blanc pour l'encre électronique."
+  },
+  "h1": "Solitaire pour Kindle et encre électronique — gratuit, sans téléchargement",
+  "tagline": "Le solitaire Klondike classique, directement dans le navigateur de votre Kindle Paperwhite, Scribe ou BOOX : aucune application à installer, rien à télécharger, ouvrez la page et distribuez.",
+  "howToPlay": {
+    "steps": [
+      "Choisissez comment le talon distribue. 1 carte retourne une carte à la fois, la façon tranquille de jouer. 3 cartes en retourne trois d'un coup : seule celle du dessus est jouable, il faut donc réfléchir un coup à l'avance. On change de mode entre deux parties, pas en cours de partie.",
+      "Construisez les colonnes. Les cartes se posent en ordre décroissant et en alternant les couleurs : un six rouge sur un sept noir, un valet noir sur une dame rouge. Seul un roi peut ouvrir une colonne vide, alors autant leur garder de la place.",
+      "Remplissez les quatre fondations. Chacune se construit par couleur, de l'as au roi. Une carte peut monter dès que la suivante de sa couleur est libre : le deux de cœur attend l'as de cœur.",
+      "Retournez le talon. Touchez la pile face cachée pour poser des cartes sur l'écart ; quand elle est vide, touchez-la de nouveau pour retourner l'écart et reparcourir le jeu, autant de fois que vous voulez.",
+      "Jouez au toucher, sans glisser. Touchez une carte pour la sélectionner — la carte et tout ce qui est posé dessus passent en noir — puis la colonne ou la fondation de destination. Retouchez la carte sélectionnée pour la reposer, ou faites un double toucher pour l'envoyer directement sur sa fondation.",
+      "Utilisez Retour et Indice. Retour annule vos derniers coups un par un : une erreur ne coûte jamais plus d'un toucher. Indice met en évidence une carte qui mérite d'être déplacée, ou le talon quand rien ne bouge sur la table. Au clavier : U annule, H donne un indice, D retourne le talon.",
+      "Gagnez la partie. Quand les quatre fondations vont de l'as au roi, la partie est gagnée. Pas de chronomètre ni d'écran de défaite : si les cartes se bloquent, annulez quelques coups ou distribuez une nouvelle partie."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 et plus récent)",
+        "status": "yes",
+        "note": "Le navigateur intégré fait tourner le jeu complet ; firmware 5.13.7 ou plus récent requis. Les sept colonnes tiennent sur l'écran de 6,8 pouces sans défilement horizontal."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "L'écran de 10,2 pouces affiche les sept colonnes et les longues suites à une taille confortable."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Même moteur de navigateur que les Paperwhite récents ; les cartes restent noir et blanc par conception, rien ne dépend de la couleur."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma et similaires)",
+        "status": "yes",
+        "note": "Navigateur Chromium complet, l'expérience encre électronique la plus fluide ; sur grand écran, les longues colonnes se lisent très bien."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage et similaires)",
+        "status": "limited",
+        "note": "Le navigateur intégré est ancien et peut ne pas exécuter le jeu selon le modèle ou la version du firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Pas de navigateur officiel ; les solutions tierces exigent de débrider la tablette."
+      },
+      {
+        "device": "Anciens Kindle (navigateur expérimental)",
+        "status": "no",
+        "note": "Les navigateurs expérimentaux d'avant 2016 n'exécutent pas le JavaScript moderne : la page reste lisible, mais le jeu ne démarre pas."
+      }
+    ]
+  },
+  "whyEInk": "Le solitaire est un jeu de cartes immobiles, et l'encre électronique un écran fait pour les images immobiles. Ici rien ne s'anime : un coup ne redessine que les deux piles touchées, le reste de la table reste aussi calme que du papier. La couleur n'est pas nécessaire non plus : les couleurs rouges sont dessinées en creux, les noires pleines, si bien que chaque carte se lit en noir et blanc.",
+  "faq": [
+    {
+      "q": "Est-ce vraiment gratuit ?",
+      "a": "Oui. Chaque partie de solitaire est gratuite, sans compte, sans péage ni publicité. Le site fait partie de la famille Inkme et vit avec les outils gratuits pour liseuses du site principal : il n'y a rien à acheter et rien à quoi s'inscrire."
+    },
+    {
+      "q": "Est-ce que ça marche sur mon Kindle Paperwhite ?",
+      "a": "Si votre Paperwhite est un modèle 2021 ou plus récent, avec un firmware 5.13.7 ou ultérieur, oui : ouvrez le navigateur intégré, saisissez l'adresse et distribuez. Les Paperwhite plus anciens, équipés du premier navigateur expérimental, affichent cette page en texte mais ne peuvent pas lancer le jeu."
+    },
+    {
+      "q": "Dois-je débrider mon Kindle ?",
+      "a": "Non. Le jeu fonctionne entièrement dans le navigateur web intégré de votre Kindle. Aucune application à installer, aucune bidouille à appliquer, aucune garantie à perdre : ouvrir un site web est la chose la plus normale pour un Kindle. Si votre appareil charge une page, il peut distribuer les cartes."
+    },
+    {
+      "q": "Puis-je jouer hors ligne ?",
+      "a": "Il faut une connexion la première fois que vous ouvrez la page, car le site est servi comme une page web ordinaire et non comme une application téléchargeable. Ensuite, le jeu tourne sur votre appareil — mais les navigateurs de liseuses ne sont pas conçus pour le hors-ligne, prévoyez donc d'être connecté au moment de commencer."
+    }
+  ],
+  "cta": {
+    "label": "Le solitaire vous plaît ? Transformez n'importe quel article web en EPUB et lisez-le sur votre Kindle — outils gratuits sur e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

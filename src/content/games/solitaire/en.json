@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Play Solitaire for Kindle & E-Ink — Free, No Download",
+    "description": "Play free Klondike Solitaire in your browser on Kindle, BOOX or Kobo. No download, no install — black-and-white cards made for e-ink screens."
+  },
+  "h1": "Solitaire for Kindle & E-Ink — Free, No Download",
+  "tagline": "Classic Klondike Solitaire that runs right in your Kindle Paperwhite, Scribe or BOOX browser — no app to install, nothing to download, just open the page and deal.",
+  "howToPlay": {
+    "steps": [
+      "Pick how the stock deals. Draw 1 turns one card over at a time — the relaxed way to play. Draw 3 turns three cards at once, so only the top one is in reach and you have to think a move ahead. You can switch modes between games, not mid-game.",
+      "Build the columns. Stack cards in descending order with colours alternating — a red six on a black seven, a black jack on a red queen. Only a king can start an empty column, so kings are the cards worth clearing space for.",
+      "Fill the four foundations. Each foundation is built up by suit from ace to king. A card can go up as soon as the next rank of its suit is free — a two of hearts waits for the ace of hearts.",
+      "Turn the stock. Tap the face-down pile to deal cards onto the waste; tap it again when it runs out to turn the waste back over and go through the deck again, as many times as you like.",
+      "Play with taps, not drags. Tap a card to select it — the card and everything stacked on it turn black — then tap the column or foundation where it should go. Tap a selected card again to put it down, or double-tap a card to send it straight to its foundation.",
+      "Use Undo and Hint. Undo steps back through your recent moves, so a wrong turn never costs more than a tap. Hint highlights a card worth moving, or the stock when nothing on the table helps. With a keyboard, U undoes, H gives a hint and D deals from the stock.",
+      "Win the game. When all four foundations hold ace through king, the game is won. There is no timer pressure and no losing screen — if the cards stop moving, undo a few steps or deal a new game."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 and later)",
+        "status": "yes",
+        "note": "The built-in browser runs the full game; needs firmware 5.13.7 or newer. All seven columns fit the 6.8-inch screen without sideways scrolling."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "The 10.2-inch screen shows all seven columns and a long run of cards at a comfortable size."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Same browser engine as recent Paperwhites; the cards stay black-and-white by design, so nothing depends on colour."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma and similar)",
+        "status": "yes",
+        "note": "Full Chromium browser, the smoothest e-ink experience; a larger screen makes long columns easy to read."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage and similar)",
+        "status": "limited",
+        "note": "The built-in browser is dated and may not run the game on every model or firmware version."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No official browser app; third-party options require jailbreaking the tablet."
+      },
+      {
+        "device": "Older Kindles (experimental browser)",
+        "status": "no",
+        "note": "Pre-2016 experimental browsers can't run modern JavaScript — this page stays readable, but the game won't start."
+      }
+    ]
+  },
+  "whyEInk": "Solitaire is a game of still cards, and e-ink is a screen built for still images. Nothing animates here: a move redraws only the two piles you touched, and the rest of the table stays as calm as printed paper. No colour is needed either — red suits are drawn hollow, black suits solid, so every card reads clearly in pure black and white.",
+  "faq": [
+    {
+      "q": "Is it really free?",
+      "a": "Yes. Every game of Solitaire is free to play with no account, no paywall and no ads. The site is part of the Inkme family and is kept running alongside the free e-reader tools on the main site, so there is nothing to buy and nothing to sign up for."
+    },
+    {
+      "q": "Does it work on my Kindle Paperwhite?",
+      "a": "If your Paperwhite is a 2021 or later model on firmware 5.13.7 or newer, yes — open the built-in browser, type in the site address and start dealing. Older Paperwhites with the early experimental browser can display this page as plain text, but they cannot run the game itself."
+    },
+    {
+      "q": "Do I need to jailbreak my Kindle?",
+      "a": "No. The game runs entirely in your Kindle's built-in web browser. There is no app to sideload, no hack to apply and no warranty to worry about — opening a website is an ordinary thing for a Kindle to do. If your device can load a web page, it can deal the cards."
+    },
+    {
+      "q": "Can I play offline?",
+      "a": "You need an internet connection the first time you open the page, because the site is delivered as a normal web page rather than a downloadable app. After it loads, the game runs locally on your device — but e-reader browsers are not built for offline use, so plan on being connected when you start."
+    }
+  ],
+  "cta": {
+    "label": "Enjoying Solitaire? Turn any web article into an EPUB and read it on your Kindle — free tools at e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

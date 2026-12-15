@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitario per Kindle e inchiostro elettronico — gratis, senza download",
+    "description": "Gioca gratis a solitario Klondike nel browser del tuo Kindle, BOOX o Kobo. Nessun download, nessuna installazione: carte in bianco e nero pensate per schermi e-ink."
+  },
+  "h1": "Solitario per Kindle e inchiostro elettronico — gratis, senza download",
+  "tagline": "Il solitario Klondike di sempre, direttamente nel browser del tuo Kindle Paperwhite, Scribe o BOOX: nessuna app da installare, niente da scaricare, apri la pagina e distribuisci.",
+  "howToPlay": {
+    "steps": [
+      "Scegli come distribuisce il mazzo. 1 carta scopre una carta alla volta, il modo rilassato di giocare. 3 carte ne scopre tre insieme: solo quella in cima è giocabile, quindi bisogna pensare una mossa avanti. Si cambia modalità tra una partita e l'altra, non a partita in corso.",
+      "Costruisci le colonne. Le carte si impilano in ordine decrescente e alternando i colori: un sei rosso su un sette nero, un fante nero su una donna rossa. Solo un re può aprire una colonna vuota, quindi vale la pena tenergli spazio.",
+      "Riempi le quattro basi. Ogni base si costruisce per seme, dall'asso al re. Una carta può salire appena la successiva del suo seme è libera: il due di cuori aspetta l'asso di cuori.",
+      "Gira il mazzo. Tocca il mazzetto coperto per posare carte sugli scarti; quando è finito, toccalo di nuovo per rigirare gli scarti e ripercorrere il mazzo, quante volte vuoi.",
+      "Gioca toccando, senza trascinare. Tocca una carta per selezionarla — la carta e tutto ciò che ha sopra diventano neri — poi la colonna o la base di destinazione. Tocca di nuovo la carta selezionata per posarla, oppure fai doppio tocco per mandarla dritta alla sua base.",
+      "Usa Indietro e Suggerimento. Indietro riavvolge le ultime mosse una alla volta, quindi un errore non costa mai più di un tocco. Suggerimento evidenzia una carta che vale la pena muovere, o il mazzo quando sul tavolo non c'è nulla di utile. Con la tastiera: U annulla, H dà un suggerimento, D gira il mazzo.",
+      "Vinci la partita. Quando le quattro basi vanno dall'asso al re, hai vinto. Nessun cronometro e nessuna schermata di sconfitta: se le carte si fermano, annulla qualche mossa o distribuisci una nuova partita."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 e successivi)",
+        "status": "yes",
+        "note": "Il browser integrato esegue l'intero gioco; serve il firmware 5.13.7 o successivo. Le sette colonne stanno nello schermo da 6,8 pollici senza scorrimento laterale."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Lo schermo da 10,2 pollici mostra tutte e sette le colonne e le sequenze lunghe a una dimensione comoda."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Stesso motore del browser dei Paperwhite recenti; le carte sono in bianco e nero per scelta, nulla dipende dal colore."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma e simili)",
+        "status": "yes",
+        "note": "Browser Chromium completo, l'esperienza e-ink più fluida; sugli schermi grandi le colonne lunghe si leggono bene."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage e simili)",
+        "status": "limited",
+        "note": "Il browser integrato è datato e potrebbe non eseguire il gioco su tutti i modelli o le versioni di firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Nessun browser ufficiale; le alternative di terze parti richiedono lo sblocco del tablet."
+      },
+      {
+        "device": "Kindle più vecchi (browser sperimentale)",
+        "status": "no",
+        "note": "I browser sperimentali precedenti al 2016 non eseguono JavaScript moderno: la pagina resta leggibile, ma il gioco non parte."
+      }
+    ]
+  },
+  "whyEInk": "Il solitario è un gioco di carte ferme e l'inchiostro elettronico è uno schermo fatto per le immagini ferme. Qui non si anima nulla: una mossa ridisegna solo i due mazzetti che tocchi, il resto del tavolo resta calmo come la carta stampata. Non serve nemmeno il colore: i semi rossi sono disegnati vuoti, i neri pieni, così ogni carta si legge in bianco e nero.",
+  "faq": [
+    {
+      "q": "È davvero gratis?",
+      "a": "Sì. Ogni partita a solitario è gratuita, senza account, senza barriere a pagamento e senza pubblicità. Il sito fa parte della famiglia Inkme e vive insieme agli strumenti gratuiti per e-reader del sito principale: non c'è nulla da comprare e nulla a cui iscriversi."
+    },
+    {
+      "q": "Funziona sul mio Kindle Paperwhite?",
+      "a": "Se il tuo Paperwhite è un modello del 2021 o successivo con firmware 5.13.7 o più recente, sì: apri il browser integrato, digita l'indirizzo e inizia a distribuire. I Paperwhite più vecchi, con il primo browser sperimentale, mostrano questa pagina come testo ma non riescono a far girare il gioco."
+    },
+    {
+      "q": "Devo sbloccare il mio Kindle?",
+      "a": "No. Il gioco funziona interamente nel browser web integrato del Kindle. Nessuna app da installare, nessuna modifica da applicare, nessuna garanzia da perdere: aprire un sito web è la cosa più normale per un Kindle. Se il tuo dispositivo carica una pagina, può distribuire le carte."
+    },
+    {
+      "q": "Posso giocare offline?",
+      "a": "Serve una connessione la prima volta che apri la pagina, perché il sito viene servito come una normale pagina web e non come un'app scaricabile. Poi il gioco gira sul tuo dispositivo — ma i browser degli e-reader non sono pensati per l'uso offline, quindi conta di essere connesso quando inizi."
+    }
+  ],
+  "cta": {
+    "label": "Ti piace il solitario? Trasforma qualsiasi articolo web in un EPUB e leggilo sul tuo Kindle — strumenti gratuiti su e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

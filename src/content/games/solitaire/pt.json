@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Paciência para Kindle e tinta eletrónica — grátis, sem download",
+    "description": "Jogue paciência Klondike grátis no navegador do seu Kindle, BOOX ou Kobo. Sem download nem instalação: cartas a preto e branco pensadas para ecrãs de tinta eletrónica."
+  },
+  "h1": "Paciência para Kindle e tinta eletrónica — grátis, sem download",
+  "tagline": "A paciência Klondike de sempre, direto no navegador do seu Kindle Paperwhite, Scribe ou BOOX: sem instalar nada, sem baixar nada, abra a página e distribua.",
+  "howToPlay": {
+    "steps": [
+      "Escolha como o monte distribui. 1 carta vira uma carta de cada vez, o modo tranquilo de jogar. 3 cartas vira três de uma vez, por isso só a de cima está ao alcance e é preciso pensar uma jogada à frente. Pode mudar de modo entre partidas, não a meio de uma.",
+      "Monte as colunas. As cartas empilham-se por ordem decrescente e alternando as cores: um seis vermelho sobre um sete preto, um valete preto sobre uma dama vermelha. Só um rei pode abrir uma coluna vazia, por isso vale a pena guardar-lhe lugar.",
+      "Encha as quatro fundações. Cada uma é construída por naipe, do ás ao rei. Uma carta pode subir assim que a seguinte do seu naipe fica livre: o dois de copas espera pelo ás de copas.",
+      "Vire o monte. Toque no monte virado para baixo para passar cartas para o descarte; quando acabar, toque outra vez para virar o descarte e percorrer o baralho de novo, quantas vezes quiser.",
+      "Jogue tocando, sem arrastar. Toque numa carta para a selecionar — a carta e tudo o que está em cima dela ficam pretos — e depois na coluna ou fundação de destino. Toque de novo na carta selecionada para a largar, ou faça um toque duplo para a enviar direta para a sua fundação.",
+      "Use Desfazer e Dica. Desfazer recua as suas últimas jogadas uma a uma, por isso um erro nunca custa mais do que um toque. Dica realça uma carta que vale a pena mover, ou o monte quando nada na mesa ajuda. Com teclado: U desfaz, H dá uma dica e D vira o monte.",
+      "Ganhe a partida. Quando as quatro fundações vão do ás ao rei, ganhou. Não há cronómetro nem ecrã de derrota: se as cartas pararem, desfaça alguns passos ou distribua uma nova partida."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 e posteriores)",
+        "status": "yes",
+        "note": "O navegador integrado corre o jogo completo; precisa de firmware 5.13.7 ou posterior. As sete colunas cabem no ecrã de 6,8 polegadas sem deslocamento lateral."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "O ecrã de 10,2 polegadas mostra as sete colunas e as sequências longas num tamanho confortável."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "O mesmo motor de navegador dos Paperwhite recentes; as cartas são a preto e branco por desenho, nada depende da cor."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma e semelhantes)",
+        "status": "yes",
+        "note": "Navegador Chromium completo, a experiência mais fluida em tinta eletrónica; em ecrãs grandes as colunas longas leem-se bem."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage e semelhantes)",
+        "status": "limited",
+        "note": "O navegador integrado é antigo e pode não correr o jogo em todos os modelos ou versões de firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Não há navegador oficial; as opções de terceiros exigem desbloquear o tablet."
+      },
+      {
+        "device": "Kindles mais antigos (navegador experimental)",
+        "status": "no",
+        "note": "Os navegadores experimentais anteriores a 2016 não correm JavaScript moderno: a página continua legível, mas o jogo não arranca."
+      }
+    ]
+  },
+  "whyEInk": "A paciência é um jogo de cartas paradas e a tinta eletrónica é um ecrã feito para imagens paradas. Aqui nada se anima: uma jogada só redesenha os dois montes em que tocou, o resto da mesa fica tão calmo como papel impresso. Também não é preciso cor: os naipes vermelhos são desenhados vazios e os pretos cheios, por isso cada carta lê-se a preto e branco.",
+  "faq": [
+    {
+      "q": "É mesmo grátis?",
+      "a": "Sim. Todas as partidas de paciência são gratuitas, sem conta, sem barreiras de pagamento e sem anúncios. O site faz parte da família Inkme e é mantido juntamente com as ferramentas gratuitas para e-readers do site principal, por isso não há nada para comprar nem nada a que aderir."
+    },
+    {
+      "q": "Funciona no meu Kindle Paperwhite?",
+      "a": "Se o seu Paperwhite for um modelo de 2021 ou posterior com firmware 5.13.7 ou mais recente, sim: abra o navegador integrado, escreva o endereço e comece a distribuir. Os Paperwhite mais antigos, com o primeiro navegador experimental, mostram esta página em texto, mas não conseguem correr o jogo."
+    },
+    {
+      "q": "Preciso de desbloquear o meu Kindle?",
+      "a": "Não. O jogo corre inteiramente no navegador web integrado do seu Kindle. Não há aplicação para instalar, nem alteração a fazer, nem garantia a perder: abrir um site é a coisa mais normal para um Kindle. Se o seu dispositivo carrega uma página, consegue distribuir as cartas."
+    },
+    {
+      "q": "Posso jogar offline?",
+      "a": "Precisa de ligação à internet da primeira vez que abre a página, porque o site é entregue como uma página web normal e não como uma aplicação transferível. Depois, o jogo corre no seu dispositivo — mas os navegadores dos e-readers não foram feitos para uso offline, por isso conte com estar ligado quando começar."
+    }
+  ],
+  "cta": {
+    "label": "Gosta de paciência? Transforme qualquer artigo web num EPUB e leia-o no seu Kindle — ferramentas gratuitas em e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

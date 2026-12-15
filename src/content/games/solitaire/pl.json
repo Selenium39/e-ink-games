@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Pasjans dla Kindle i e-ink — za darmo, bez pobierania",
+    "description": "Zagraj za darmo w pasjansa Klondike w przeglądarce Kindle, BOOX lub Kobo. Bez pobierania i instalacji — czarno-białe karty stworzone dla ekranów e-ink."
+  },
+  "h1": "Pasjans dla Kindle i e-ink — za darmo, bez pobierania",
+  "tagline": "Klasyczny pasjans Klondike prosto w przeglądarce Kindle Paperwhite, Scribe lub BOOX — bez instalowania aplikacji i bez pobierania, otwórz stronę i rozdawaj.",
+  "howToPlay": {
+    "steps": [
+      "Wybierz, jak rozdaje talia. „1 karta” odkrywa po jednej karcie — spokojny sposób gry. „3 karty” odkrywa trzy naraz, więc dostępna jest tylko wierzchnia i trzeba myśleć o ruch wcześniej. Tryb zmienisz między partiami, nie w trakcie gry.",
+      "Buduj kolumny. Karty układa się malejąco i na przemian kolorami — czerwona szóstka na czarnej siódemce, czarny walet na czerwonej damie. Tylko król może rozpocząć pustą kolumnę, więc warto trzymać dla królów miejsce.",
+      "Wypełnij cztery fundamenty. Każdy buduje się według koloru, od asa do króla. Kartę można odłożyć, gdy tylko zwolni się następna w jej kolorze — dwójka kier czeka na asa kier.",
+      "Odkrywaj talię. Dotknij zakrytej talii, aby przełożyć karty na stos; gdy talia się skończy, dotknij jeszcze raz, aby odwrócić stos z powrotem i przejść talię od nowa — tyle razy, ile chcesz.",
+      "Graj dotykiem, bez przeciągania. Dotknij karty, aby ją wybrać — karta i wszystko, co na niej leży, staną się czarne — a potem kolumny lub fundamentu, dokąd ma trafić. Dotknij wybranej karty ponownie, aby ją odłożyć, albo dotknij dwukrotnie, aby wysłać ją prosto na fundament.",
+      "Korzystaj z cofania i podpowiedzi. Cofanie odwraca ostatnie ruchy jeden po drugim, więc pomyłka kosztuje najwyżej jedno dotknięcie. Podpowiedź wyróżnia kartę, którą warto ruszyć, albo talię, gdy na stole nic nie pomaga. Z klawiaturą: U cofa, H daje podpowiedź, D odkrywa talię.",
+      "Wygraj partię. Gdy na czterech fundamentach leżą karty od asa do króla, partia jest wygrana. Nie ma zegara ani ekranu porażki — jeśli karty się zatrzymają, cofnij kilka ruchów albo rozdaj nową partię."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 i nowsze)",
+        "status": "yes",
+        "note": "Wbudowana przeglądarka uruchamia całą grę; wymagane oprogramowanie 5.13.7 lub nowsze. Siedem kolumn mieści się na 6,8-calowym ekranie bez przewijania w poziomie."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "10,2-calowy ekran pokazuje wszystkie siedem kolumn i długie ciągi kart w wygodnym rozmiarze."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Ten sam silnik przeglądarki co w nowych Paperwhite; karty są celowo czarno-białe, nic nie zależy od koloru."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma i podobne)",
+        "status": "yes",
+        "note": "Pełna przeglądarka Chromium — najpłynniejsze doświadczenie na e-inku; na dużym ekranie długie kolumny czyta się wygodnie."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage i podobne)",
+        "status": "limited",
+        "note": "Wbudowana przeglądarka jest przestarzała i może nie uruchomić gry na każdym modelu lub wersji oprogramowania."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Brak oficjalnej przeglądarki; rozwiązania firm trzecich wymagają odblokowania tabletu."
+      },
+      {
+        "device": "Starsze Kindle (przeglądarka eksperymentalna)",
+        "status": "no",
+        "note": "Przeglądarki eksperymentalne sprzed 2016 roku nie obsługują nowoczesnego JavaScriptu — stronę da się przeczytać, ale gra się nie uruchomi."
+      }
+    ]
+  },
+  "whyEInk": "Pasjans to gra z nieruchomych kart, a e-ink to ekran stworzony do nieruchomych obrazów. Nic tu się nie animuje: ruch przerysowuje tylko dwa stosy, których dotkniesz, a reszta stołu pozostaje tak spokojna jak papier. Kolor też nie jest potrzebny — czerwone kolory są narysowane pustym konturem, czarne pełne, więc każdą kartę widać wyraźnie w czerni i bieli.",
+  "faq": [
+    {
+      "q": "Czy to naprawdę jest darmowe?",
+      "a": "Tak. Każda partia pasjansa jest darmowa — bez konta, bez paywalla i bez reklam. Serwis należy do rodziny Inkme i działa razem z darmowymi narzędziami dla czytników w serwisie głównym, więc nie ma czego kupować ani gdzie się rejestrować."
+    },
+    {
+      "q": "Czy zadziała na moim Kindle Paperwhite?",
+      "a": "Jeśli masz Paperwhite z 2021 roku lub nowszy, z oprogramowaniem 5.13.7 lub nowszym, to tak — otwórz wbudowaną przeglądarkę, wpisz adres i zaczynaj rozdawać. Starsze Paperwhite z wczesną przeglądarką eksperymentalną pokażą tę stronę jako tekst, ale nie uruchomią samej gry."
+    },
+    {
+      "q": "Czy muszę odblokować Kindle?",
+      "a": "Nie. Gra działa w całości we wbudowanej przeglądarce internetowej Kindle. Nie trzeba instalować aplikacji, niczego modyfikować ani ryzykować gwarancji — otwarcie strony to dla Kindle najzwyklejsza rzecz. Jeśli urządzenie wczytuje stronę, to rozdaje karty."
+    },
+    {
+      "q": "Czy mogę grać offline?",
+      "a": "Przy pierwszym otwarciu strony potrzebne jest połączenie z internetem, bo serwis jest dostarczany jako zwykła strona, a nie aplikacja do pobrania. Potem gra działa na samym urządzeniu — ale przeglądarki czytników nie są stworzone do pracy offline, więc zaczynaj z połączeniem."
+    }
+  ],
+  "cta": {
+    "label": "Podoba Ci się pasjans? Zamień dowolny artykuł z sieci w EPUB i przeczytaj go na Kindle — darmowe narzędzia na e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

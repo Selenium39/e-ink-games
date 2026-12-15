@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitario para Kindle y tinta electrónica — gratis, sin descarga",
+    "description": "Juega gratis al solitario Klondike en el navegador de tu Kindle, BOOX o Kobo. Sin descargas ni instalación: cartas en blanco y negro pensadas para pantallas de tinta electrónica."
+  },
+  "h1": "Solitario para Kindle y tinta electrónica — gratis, sin descarga",
+  "tagline": "El solitario Klondike de siempre, directamente en el navegador de tu Kindle Paperwhite, Scribe o BOOX: sin instalar nada, sin descargar nada, abre la página y reparte.",
+  "howToPlay": {
+    "steps": [
+      "Elige cómo reparte el mazo. 1 carta descubre una carta cada vez, la forma tranquila de jugar. 3 cartas descubre tres de golpe, así que solo la de arriba está a tu alcance y toca pensar un movimiento por delante. Puedes cambiar de modo entre partidas, no a mitad de una.",
+      "Monta las columnas. Las cartas se apilan en orden descendente y alternando colores: un seis rojo sobre un siete negro, una jota negra sobre una reina roja. Solo un rey puede empezar una columna vacía, así que merece la pena guardarles sitio.",
+      "Llena las cuatro bases. Cada base se construye por palo, del as al rey. Una carta puede subir en cuanto queda libre la siguiente de su palo: el dos de corazones espera al as de corazones.",
+      "Gira el mazo. Toca el montón boca abajo para pasar cartas al descarte; cuando se acabe, tócalo otra vez para darle la vuelta al descarte y recorrer la baraja de nuevo, tantas veces como quieras.",
+      "Juega tocando, sin arrastrar. Toca una carta para seleccionarla —la carta y todo lo que lleva encima se vuelve negro— y después la columna o la base de destino. Toca de nuevo la carta seleccionada para soltarla, o haz doble toque para enviarla directa a su base.",
+      "Usa Deshacer y Pista. Deshacer retrocede por tus últimos movimientos paso a paso, así que un error nunca cuesta más de un toque. Pista resalta una carta que conviene mover, o el mazo cuando en la mesa no hay nada útil. Con teclado: U deshace, H da una pista y D gira el mazo.",
+      "Gana la partida. Cuando las cuatro bases tienen del as al rey, has ganado. No hay reloj ni pantalla de derrota: si las cartas se paran, deshaz unos pasos o reparte una partida nueva."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 y posteriores)",
+        "status": "yes",
+        "note": "El navegador integrado ejecuta el juego completo; necesita firmware 5.13.7 o posterior. Las siete columnas caben en la pantalla de 6,8 pulgadas sin desplazamiento lateral."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "La pantalla de 10,2 pulgadas muestra las siete columnas y las series largas con un tamaño cómodo."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Mismo motor de navegador que los Paperwhite recientes; las cartas son en blanco y negro por diseño, así que nada depende del color."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma y similares)",
+        "status": "yes",
+        "note": "Navegador Chromium completo, la experiencia más fluida en tinta electrónica; en pantallas grandes las columnas largas se leen muy bien."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage y similares)",
+        "status": "limited",
+        "note": "El navegador integrado está anticuado y puede no ejecutar el juego en todos los modelos o versiones de firmware."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "No hay navegador oficial; las opciones de terceros requieren liberar el tablet."
+      },
+      {
+        "device": "Kindles antiguos (navegador experimental)",
+        "status": "no",
+        "note": "Los navegadores experimentales anteriores a 2016 no ejecutan JavaScript moderno: la página se puede leer, pero el juego no arranca."
+      }
+    ]
+  },
+  "whyEInk": "El solitario es un juego de cartas quietas y la tinta electrónica es una pantalla hecha para imágenes quietas. Aquí no se anima nada: cada movimiento redibuja solo los dos montones que tocas y el resto de la mesa queda tan tranquila como el papel. Tampoco hace falta color: los palos rojos se dibujan huecos y los negros macizos, así que cada carta se lee en blanco y negro puro.",
+  "faq": [
+    {
+      "q": "¿Es realmente gratis?",
+      "a": "Sí. Todas las partidas de solitario son gratuitas, sin cuenta, sin muro de pago y sin anuncios. El sitio forma parte de la familia Inkme y se mantiene junto a las herramientas gratuitas para lectores de la web principal, así que no hay nada que comprar ni a lo que registrarse."
+    },
+    {
+      "q": "¿Funciona en mi Kindle Paperwhite?",
+      "a": "Si tu Paperwhite es un modelo de 2021 o posterior con firmware 5.13.7 o más reciente, sí: abre el navegador integrado, escribe la dirección y empieza a repartir. Los Paperwhite más antiguos, con el navegador experimental primitivo, pueden mostrar esta página como texto, pero no ejecutar el juego."
+    },
+    {
+      "q": "¿Tengo que liberar mi Kindle?",
+      "a": "No. El juego funciona íntegramente en el navegador web integrado de tu Kindle. No hay aplicación que instalar, ni parche que aplicar, ni garantía que perder: abrir una página web es lo más normal para un Kindle. Si tu dispositivo carga una web, puede repartir las cartas."
+    },
+    {
+      "q": "¿Puedo jugar sin conexión?",
+      "a": "Necesitas conexión la primera vez que abres la página, porque el sitio se entrega como una web normal y no como una aplicación descargable. Después, el juego funciona en tu dispositivo — pero los navegadores de los lectores no están pensados para usarse sin conexión, así que cuenta con estar conectado al empezar."
+    }
+  ],
+  "cta": {
+    "label": "¿Te gusta el solitario? Convierte cualquier artículo web en un EPUB y léelo en tu Kindle: herramientas gratuitas en e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitaire voor Kindle en e-ink — gratis, zonder download",
+    "description": "Speel gratis Klondike-solitaire in de browser van je Kindle, BOOX of Kobo. Geen download, geen installatie — zwart-witte kaarten gemaakt voor e-inkschermen."
+  },
+  "h1": "Solitaire voor Kindle en e-ink — gratis, zonder download",
+  "tagline": "Klassieke Klondike-solitaire gewoon in de browser van je Kindle Paperwhite, Scribe of BOOX — geen app installeren, niets downloaden, open de pagina en delen maar.",
+  "howToPlay": {
+    "steps": [
+      "Kies hoe de stapel deelt. 1 kaart draait één kaart tegelijk om — de ontspannen manier. 3 kaarten draait er drie tegelijk om, dus alleen de bovenste is bruikbaar en je moet een zet vooruitdenken. Wisselen kan tussen twee partijen, niet halverwege een spel.",
+      "Bouw de kolommen. Kaarten liggen aflopend en met afwisselende kleuren — een rode zes op een zwarte zeven, een zwarte boer op een rode vrouw. Alleen een heer mag een lege kolom beginnen, dus het loont om plaats voor heren te bewaren.",
+      "Vul de vier bases. Elke basis wordt per kleur opgebouwd van aas tot heer. Een kaart mag omhoog zodra de volgende van haar kleur vrij is — de harten twee wacht op de harten aas.",
+      "Draai de stapel om. Tik op de omgekeerde stapel om kaarten op de aflegstapel te leggen; is hij leeg, tik dan nog eens om de aflegstapel terug te draaien en het spel opnieuw te doorlopen, zo vaak je wilt.",
+      "Speel met tikken, niet met slepen. Tik op een kaart om die te selecteren — de kaart en alles wat erop ligt wordt zwart — en daarna op de kolom of basis waar ze heen moet. Tik nog eens op de geselecteerde kaart om haar los te laten, of dubbeltik om haar rechtstreeks naar haar basis te sturen.",
+      "Gebruik Ongedaan maken en Tip. Ongedaan maken zet je laatste zetten één voor één terug, dus een vergissing kost nooit meer dan één tik. Tip markeert een kaart die de moeite waard is, of de stapel als er op tafel niets helpt. Met toetsenbord: U maakt ongedaan, H geeft een tip, D draait de stapel om.",
+      "Win het spel. Liggen in alle vier de bases de kaarten van aas tot heer, dan heb je gewonnen. Er is geen klok en geen verliesscherm — liggen de kaarten vast, maak dan een paar zetten ongedaan of deel een nieuw spel."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 en later)",
+        "status": "yes",
+        "note": "De ingebouwde browser draait het hele spel; firmware 5.13.7 of nieuwer nodig. Alle zeven kolommen passen op het 6,8-inch scherm zonder horizontaal scrollen."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Het 10,2-inch scherm toont alle zeven kolommen en lange reeksen op een prettige grootte."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Zelfde browserengine als recente Paperwhites; de kaarten zijn bewust zwart-wit, niets hangt van kleur af."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma en vergelijkbaar)",
+        "status": "yes",
+        "note": "Volledige Chromium-browser, de soepelste e-inkervaring; op een groot scherm lezen lange kolommen makkelijk."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage en vergelijkbaar)",
+        "status": "limited",
+        "note": "De ingebouwde browser is verouderd en draait het spel mogelijk niet op elk model of elke firmwareversie."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Geen officiële browserapp; oplossingen van derden vragen om een jailbreak van de tablet."
+      },
+      {
+        "device": "Oudere Kindles (experimentele browser)",
+        "status": "no",
+        "note": "Experimentele browsers van vóór 2016 draaien geen moderne JavaScript — de pagina blijft leesbaar, maar het spel start niet."
+      }
+    ]
+  },
+  "whyEInk": "Solitaire is een spel van stille kaarten en e-ink is een scherm dat gemaakt is voor stille beelden. Hier beweegt niets: een zet tekent alleen de twee stapels die je aanraakt opnieuw, de rest van de tafel blijft zo rustig als papier. Kleur is ook niet nodig — rode kleuren zijn hol getekend, zwarte gevuld, zodat elke kaart in puur zwart-wit goed te lezen is.",
+  "faq": [
+    {
+      "q": "Is het echt gratis?",
+      "a": "Ja. Elke partij solitaire is gratis, zonder account, zonder betaalmuur en zonder advertenties. De site hoort bij de Inkme-familie en draait mee met de gratis e-readertools van de hoofdsite, dus er valt niets te kopen en nergens aan te melden."
+    },
+    {
+      "q": "Werkt het op mijn Kindle Paperwhite?",
+      "a": "Is je Paperwhite een model van 2021 of later met firmware 5.13.7 of nieuwer, dan werkt het — open de ingebouwde browser, typ het adres in en begin te delen. Oudere Paperwhites met de vroege experimentele browser tonen deze pagina als tekst, maar kunnen het spel niet draaien."
+    },
+    {
+      "q": "Moet ik mijn Kindle jailbreaken?",
+      "a": "Nee. Het spel draait volledig in de ingebouwde webbrowser van je Kindle. Er is geen app om te installeren, geen trucje nodig en geen garantie die je kwijtraakt — een webpagina openen is voor een Kindle heel gewoon. Kan je apparaat een pagina laden, dan kan het kaarten delen."
+    },
+    {
+      "q": "Kan ik offline spelen?",
+      "a": "De eerste keer dat je de pagina opent heb je internet nodig, want de site wordt geleverd als gewone webpagina en niet als downloadbare app. Daarna draait het spel op je apparaat — maar e-readerbrowsers zijn niet gemaakt voor offline gebruik, dus reken erop dat je verbonden bent als je begint."
+    }
+  ],
+  "cta": {
+    "label": "Plezier met solitaire? Maak van elk webartikel een EPUB en lees het op je Kindle — gratis tools op e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

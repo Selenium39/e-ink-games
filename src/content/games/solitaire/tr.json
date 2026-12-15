@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Kindle ve e-mürekkep için Solitaire — ücretsiz, indirme yok",
+    "description": "Kindle, BOOX veya Kobo tarayıcısında ücretsiz Klondike solitaire oynayın. İndirme ve kurulum yok — e-mürekkep ekranlar için tasarlanmış siyah-beyaz kartlar."
+  },
+  "h1": "Kindle ve e-mürekkep için Solitaire — ücretsiz, indirme yok",
+  "tagline": "Klasik Klondike solitaire, Kindle Paperwhite, Scribe veya BOOX tarayıcınızda: uygulama kurmadan, hiçbir şey indirmeden, sayfayı açıp dağıtın.",
+  "howToPlay": {
+    "steps": [
+      "Destenin nasıl dağıttığını seçin. '1 kart' her seferinde tek kart açar — rahat oyun biçimi. '3 kart' aynı anda üç kart açar; yalnızca en üstteki oynanabilir, bu yüzden bir hamle ilerisini düşünmek gerekir. Mod, oyunlar arasında değişir, oyunun ortasında değişmez.",
+      "Sütunları kurun. Kartlar azalan sırayla ve renkleri dönüşümlü olarak dizilir — siyah yedinin üstüne kırmızı altı, kırmızı kızın üstüne siyah bacak. Boş sütuna yalnızca papaz konur, bu yüzden papazlar için yer tutmaya değer.",
+      "Dört temeli doldurun. Her temel renklerine göre as'tan papaza kadar dizilir. Aynı renkten sıradaki kart boşa çıktığında kart yukarı gidebilir — kupa ikilisi kupa asını bekler.",
+      "Desteyi çevirin. Kapalı desteye dokunarak kartları açık desteye alın; deste bitince yeniden dokunun, açık deste olduğu gibi geri döner ve desteyi baştan gezersiniz — istediğiniz kadar.",
+      "Sürüklemeden, dokunarak oynayın. Bir karta dokunup seçin — kart ve üstündeki her şey siyaha döner — ardından gideceği sütuna veya temele dokunun. Seçili karta yeniden dokunmak seçimi kaldırır; çift dokunuş kartı doğrudan temeline gönderir.",
+      "Geri al ve İpucu'nu kullanın. Geri al son hamlelerinizi tek tek geri sarar, bu yüzden bir yanlışlık en fazla bir dokunuş tutar. İpucu taşımaya değer bir kartı, masada işe yarar bir şey yoksa desteyi vurgular. Klavyeyle: U geri alır, H ipucu verir, D desteyi çevirir.",
+      "Oyunu kazanın. Dört temelin hepsinde as'tan papaza kadar kartlar varsa kazandınız. Sayaç da yenilgi ekranı da yok — kartlar durursa birkaç hamle geri alın ya da yeni oyun dağıtın."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 ve sonrası)",
+        "status": "yes",
+        "note": "Yerleşik tarayıcı oyunun tamamını çalıştırır; 5.13.7 veya daha yeni yazılım gerekir. Yedi sütun 6,8 inçlik ekrana yana kaydırma olmadan sığar."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "10,2 inçlik ekran yedi sütunu ve uzun kart dizilerini rahat bir boyutta gösterir."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Yakın dönem Paperwhite'larla aynı tarayıcı motoru; kartlar tasarım gereği siyah-beyazdır, hiçbir şey renge bağlı değildir."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma ve benzerleri)",
+        "status": "yes",
+        "note": "Tam Chromium tarayıcı — e-mürekkepte en akıcı deneyim; büyük ekranda uzun sütunlar rahat okunur."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage ve benzerleri)",
+        "status": "limited",
+        "note": "Yerleşik tarayıcı eskidir ve her modelde veya yazılım sürümünde oyunu çalıştırmayabilir."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Resmi tarayıcı uygulaması yok; üçüncü taraf çözümler tabletin kilidinin kırılmasını gerektirir."
+      },
+      {
+        "device": "Eski Kindle'lar (deneysel tarayıcı)",
+        "status": "no",
+        "note": "2016 öncesi deneysel tarayıcılar modern JavaScript'i çalıştıramaz — sayfa okunabilir, ancak oyun başlamaz."
+      }
+    ]
+  },
+  "whyEInk": "Solitaire durgun kartların oyunu, e-mürekkep ise durgun görüntüler için yapılmış bir ekran. Burada hiçbir şey hareket etmez: bir hamle yalnızca dokunduğunuz iki desteyi yeniden çizer, masanın geri kalanı kağıt kadar sakindir. Renk de gerekmez — kırmızı renkler boş, siyahlar dolu çizilir, böylece her kart saf siyah-beyazda net okunur.",
+  "faq": [
+    {
+      "q": "Gerçekten ücretsiz mi?",
+      "a": "Evet. Her solitaire oyunu ücretsizdir; hesap, ödeme duvarı ve reklam yoktur. Site, Inkme ailesinin bir parçasıdır ve ana sitedeki ücretsiz e-okuyucu araçlarıyla birlikte yürütülür; satın alacak bir şey ve kaydolacak bir yer yoktur."
+    },
+    {
+      "q": "Kindle Paperwhite'ımda çalışır mı?",
+      "a": "Paperwhite'ınız 2021 veya sonrası bir modelse ve yazılımı 5.13.7 ya da daha yeniyse evet — yerleşik tarayıcıyı açın, adresi yazın ve dağıtmaya başlayın. İlk deneysel tarayıcılı daha eski Paperwhite'lar bu sayfayı düz metin olarak gösterir, ancak oyunu çalıştıramaz."
+    },
+    {
+      "q": "Kindle'ımın kilidini kırmam gerekir mi?",
+      "a": "Hayır. Oyun tamamen Kindle'ınızın yerleşik web tarayıcısında çalışır. Yüklenecek uygulama, uygulanacak bir düzenleme ya da kaybedilecek garanti yoktur — bir web sayfasını açmak Kindle için en olağan iş. Cihazınız bir sayfayı yükleyebiliyorsa kartları da dağıtabilir."
+    },
+    {
+      "q": "Çevrimdışı oynayabilir miyim?",
+      "a": "Sayfayı ilk kez açarken internet bağlantısı gerekir, çünkü site indirilebilir bir uygulama değil, sıradan bir web sayfası olarak sunulur. Yüklendikten sonra oyun cihazınızda çalışır — ancak e-okuyucu tarayıcıları çevrimdışı kullanım için tasarlanmamıştır, bu yüzden başlarken bağlantıda olmayı hesaba katın."
+    }
+  ],
+  "cta": {
+    "label": "Solitaire hoşunuza gitti mi? Herhangi bir web makalesini EPUB'a çevirip Kindle'ınızda okuyun — e-ink.me'de ücretsiz araçlar",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

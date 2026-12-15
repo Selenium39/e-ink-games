@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitaire für Kindle & E-Ink — kostenlos, ohne Download",
+    "description": "Spielen Sie kostenlos Klondike-Solitär im Browser auf Kindle, BOOX oder Kobo. Ohne Download, ohne Installation — schwarz-weiße Karten für E-Ink-Displays."
+  },
+  "h1": "Solitaire für Kindle & E-Ink — kostenlos, ohne Download",
+  "tagline": "Klassisches Klondike-Solitär direkt im Browser Ihres Kindle Paperwhite, Scribe oder BOOX — keine App, kein Download, einfach die Seite öffnen und loslegen.",
+  "howToPlay": {
+    "steps": [
+      "Wählen Sie, wie der Stapel gibt. 1 Karte deckt jeweils eine Karte auf — die entspannte Variante. 3 Karten deckt drei auf einmal auf, nur die oberste ist spielbar, also einen Zug vorausdenken. Wechseln können Sie zwischen zwei Partien, nicht mitten im Spiel.",
+      "Bauen Sie die Spalten. Karten liegen absteigend und mit wechselnden Farben — eine rote Sechs auf eine schwarze Sieben, ein schwarzer Bube auf eine rote Dame. Nur ein König darf eine leere Spalte beginnen, deshalb lohnt es sich, Platz für Könige zu schaffen.",
+      "Füllen Sie die vier Ablagefelder. Jedes wird nach Farbe von Ass bis König aufgebaut. Eine Karte kann hinauf, sobald die nächste Stufe ihrer Farbe frei ist — die Herz-Zwei wartet auf das Herz-Ass.",
+      "Drehen Sie den Stapel um. Tippen Sie auf den verdeckten Stapel, um Karten auf die Ablage zu legen; ist er leer, tippen Sie erneut, um die Ablage wieder umzudrehen — so oft Sie möchten.",
+      "Spielen mit Tippen, nicht mit Ziehen. Tippen Sie eine Karte an, um sie auszuwählen — sie und alles, was darauf liegt, wird schwarz — und dann auf die Spalte oder das Ablagefeld, wohin sie soll. Tippen Sie die ausgewählte Karte noch einmal an, um sie abzulegen, oder tippen Sie doppelt, um sie direkt auf ihr Ablagefeld zu schicken.",
+      "Nutzen Sie Zurück und Tipp. Zurück nimmt die letzten Züge Schritt für Schritt zurück, ein Fehlgriff kostet also nie mehr als ein Tippen. Tipp markiert eine Karte, die sich lohnt, oder den Stapel, wenn auf dem Tisch nichts hilft. Mit Tastatur: U nimmt zurück, H gibt einen Tipp, D deckt auf.",
+      "Gewinnen Sie die Partie. Liegen in allen vier Ablagefeldern die Karten von Ass bis König, ist das Spiel gewonnen. Es gibt keinen Zeitdruck und kein Verlieren — geht nichts mehr, nehmen Sie ein paar Züge zurück oder teilen neu."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (ab 2021)",
+        "status": "yes",
+        "note": "Der integrierte Browser führt das komplette Spiel aus; benötigt Firmware 5.13.7 oder neuer. Alle sieben Spalten passen ohne Querscrollen auf das 6,8-Zoll-Display."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "Das 10,2-Zoll-Display zeigt alle sieben Spalten und lange Kartenfolgen in angenehmer Größe."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Gleiche Browser-Engine wie aktuelle Paperwhites; die Karten bleiben bewusst schwarz-weiß, nichts hängt von Farbe ab."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma und ähnliche)",
+        "status": "yes",
+        "note": "Vollständiger Chromium-Browser, das flüssigste E-Ink-Erlebnis; auf größeren Displays sind lange Spalten gut lesbar."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage und ähnliche)",
+        "status": "limited",
+        "note": "Der integrierte Browser ist veraltet und führt das Spiel je nach Modell oder Firmware möglicherweise nicht aus."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Keine offizielle Browser-App; Alternativen aus dem Netz erfordern einen Jailbreak des Tablets."
+      },
+      {
+        "device": "Ältere Kindles (experimenteller Browser)",
+        "status": "no",
+        "note": "Experimentelle Browser vor 2016 können modernes JavaScript nicht ausführen — die Seite bleibt lesbar, das Spiel startet aber nicht."
+      }
+    ]
+  },
+  "whyEInk": "Solitär ist ein Spiel aus ruhigen Karten, und E-Ink ist ein Display für ruhige Bilder. Nichts bewegt sich hier: Ein Zug zeichnet nur die beiden Stapel neu, die Sie berührt haben, der Rest bleibt so still wie Papier. Auch Farbe braucht es nicht — rote Farben sind hohl gezeichnet, schwarze gefüllt, sodass jede Karte in reinem Schwarz-Weiß klar lesbar bleibt.",
+  "faq": [
+    {
+      "q": "Ist es wirklich kostenlos?",
+      "a": "Ja. Jede Partie Solitär ist kostenlos, ohne Konto, ohne Bezahlschranke und ohne Werbung. Die Seite gehört zur Inkme-Familie und wird zusammen mit den kostenlosen E-Reader-Werkzeugen der Hauptseite betrieben — es gibt nichts zu kaufen und nichts, wofür man sich anmelden müsste."
+    },
+    {
+      "q": "Funktioniert es auf meinem Kindle Paperwhite?",
+      "a": "Ist Ihr Paperwhite ein Modell ab 2021 mit Firmware 5.13.7 oder neuer, ja — öffnen Sie den integrierten Browser, geben Sie die Adresse ein und legen Sie los. Ältere Paperwhites mit dem frühen experimentellen Browser zeigen diese Seite nur als Text, können das Spiel aber nicht ausführen."
+    },
+    {
+      "q": "Muss ich meinen Kindle jailbreaken?",
+      "a": "Nein. Das Spiel läuft vollständig im integrierten Webbrowser Ihres Kindle. Es gibt keine App zu installieren, keinen Hack anzuwenden und keine Garantie, die Sie verlieren — eine Webseite zu öffnen ist für einen Kindle das Normalste der Welt. Wenn Ihr Gerät eine Webseite laden kann, kann es auch Karten austeilen."
+    },
+    {
+      "q": "Kann ich offline spielen?",
+      "a": "Beim ersten Öffnen der Seite brauchen Sie eine Internetverbindung, denn die Seite wird als normale Webseite ausgeliefert und nicht als herunterladbare App. Danach läuft das Spiel lokal auf Ihrem Gerät — E-Reader-Browser sind aber nicht für den Offline-Betrieb gebaut, planen Sie also mit Verbindung, wenn Sie anfangen."
+    }
+  ],
+  "cta": {
+    "label": "Spaß mit Solitär? Verwandeln Sie jeden Webartikel in ein EPUB und lesen Sie ihn auf Ihrem Kindle — kostenlose Werkzeuge auf e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

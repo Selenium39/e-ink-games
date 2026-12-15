@@ -138,6 +138,30 @@ export const GAMES: readonly GameMeta[] = [
     }
   },
   {
+    "slug": "solitaire",
+    "title": "Solitaire",
+    "category": "puzzle",
+    "difficulties": [
+      "draw-1",
+      "draw-3"
+    ],
+    "engineFeatures": [
+      "timer",
+      "undo",
+      "hints"
+    ],
+    "seeded": false,
+    "seo": {
+      "keywordsHint": [
+        "solitaire for kindle",
+        "e ink solitaire",
+        "klondike solitaire online free",
+        "card games for kindle no download"
+      ],
+      "videoGameGenre": "Card Game"
+    }
+  },
+  {
     "slug": "sudoku",
     "title": "Sudoku",
     "category": "puzzle",

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solitaire för Kindle och e-bläck — gratis, utan nedladdning",
+    "description": "Spela gratis Klondike-solitaire i webbläsaren på din Kindle, BOOX eller Kobo. Ingen nedladdning, ingen installation — svartvita kort gjorda för e-bläckskärmar."
+  },
+  "h1": "Solitaire för Kindle och e-bläck — gratis, utan nedladdning",
+  "tagline": "Klassisk Klondike-solitaire direkt i webbläsaren på din Kindle Paperwhite, Scribe eller BOOX — ingen app att installera, inget att ladda ner, öppna sidan och dela ut.",
+  "howToPlay": {
+    "steps": [
+      "Välj hur högen delar ut. 1 kort vänder upp ett kort i taget — det lugna sättet att spela. 3 kort vänder upp tre på en gång, så bara det översta går att spela och du får tänka ett drag i förväg. Du byter läge mellan partier, inte mitt i ett spel.",
+      "Bygg kolumnerna. Korten läggs i fallande ordning och med växlande färg — en röd sexa på en svart sjua, en svart knekt på en röd dam. Bara en kung får inleda en tom kolumn, så det lönar sig att spara plats för kungar.",
+      "Fyll de fyra grunderna. Varje grund byggs upp efter färg från ess till kung. Ett kort kan flyttas upp så snart nästa i dess färg är ledigt — hjärter två väntar på hjärter ess.",
+      "Vänd högen. Tryck på den nedvända högen för att lägga kort på den avlagda högen; när den tar slut trycker du igen för att vända tillbaka den avlagda högen och gå igenom leken på nytt, hur många gånger du vill.",
+      "Spela med tryck, inte med drag. Tryck på ett kort för att välja det — kortet och allt som ligger på det blir svart — och tryck sedan på kolumnen eller grunden dit det ska. Tryck på det valda kortet igen för att lägga ned det, eller dubbeltryck för att skicka det direkt till sin grund.",
+      "Använd Ångra och Tips. Ångra backar dina senaste drag ett i taget, så ett misstag kostar aldrig mer än ett tryck. Tips markerar ett kort som är värt att flytta, eller högen när inget på bordet hjälper. Med tangentbord: U ångrar, H ger tips, D vänder högen.",
+      "Vinn partiet. När alla fyra grunderna rymmer ess till kung har du vunnit. Det finns ingen klocka och ingen förlustskärm — står korten stilla kan du ångra några drag eller dela ut en ny omgång."
+    ]
+  },
+  "deviceTable": {
+    "rows": [
+      {
+        "device": "Kindle Paperwhite (2021 och senare)",
+        "status": "yes",
+        "note": "Den inbyggda webbläsaren kör hela spelet; kräver firmware 5.13.7 eller nyare. Alla sju kolumner får plats på 6,8-tumsskärmen utan sidscrollning."
+      },
+      {
+        "device": "Kindle Scribe",
+        "status": "yes",
+        "note": "10,2-tumsskärmen visar alla sju kolumner och långa kortserier i behaglig storlek."
+      },
+      {
+        "device": "Kindle Colorsoft",
+        "status": "yes",
+        "note": "Samma webbläsarmotor som nya Paperwhite; korten är svartvita medvetet, inget beror på färg."
+      },
+      {
+        "device": "BOOX (Go, Note, Tab, Palma och liknande)",
+        "status": "yes",
+        "note": "Fullständig Chromium-webbläsare, den smidigaste e-bläckupplevelsen; på större skärmar är långa kolumner lätta att läsa."
+      },
+      {
+        "device": "Kobo (Clara, Libra, Sage och liknande)",
+        "status": "limited",
+        "note": "Den inbyggda webbläsaren är föråldrad och kör kanske inte spelet på alla modeller eller firmwareversioner."
+      },
+      {
+        "device": "reMarkable",
+        "status": "no",
+        "note": "Ingen officiell webbläsarapp; tredjepartslösningar kräver att plattan jailbreakas."
+      },
+      {
+        "device": "Äldre Kindle (experimentell webbläsare)",
+        "status": "no",
+        "note": "Experimentella webbläsare från före 2016 kan inte köra modern JavaScript — sidan går att läsa, men spelet startar inte."
+      }
+    ]
+  },
+  "whyEInk": "Solitaire är ett spel med stilla kort, och e-bläck är en skärm gjord för stilla bilder. Ingenting animeras här: ett drag ritar bara om de två högar du rörde, resten av bordet förblir lika lugnt som papper. Färg behövs inte heller — röda färger är ritade ihåliga, svarta fyllda, så varje kort går att läsa i rent svartvitt.",
+  "faq": [
+    {
+      "q": "Är det verkligen gratis?",
+      "a": "Ja. Varje parti solitaire är gratis, utan konto, utan betalvägg och utan reklam. Sidan hör till Inkme-familjen och drivs tillsammans med de gratis e-läsarverktygen på huvudwebbplatsen, så det finns inget att köpa och inget att registrera sig för."
+    },
+    {
+      "q": "Fungerar det på min Kindle Paperwhite?",
+      "a": "Om din Paperwhite är en modell från 2021 eller senare med firmware 5.13.7 eller nyare, ja — öppna den inbyggda webbläsaren, skriv in adressen och börja dela ut. Äldre Paperwhite med den tidiga experimentella webbläsaren visar sidan som text men kan inte köra själva spelet."
+    },
+    {
+      "q": "Måste jag jailbreaka min Kindle?",
+      "a": "Nej. Spelet körs helt i din Kindles inbyggda webbläsare. Det finns ingen app att installera, ingen modifiering att göra och ingen garanti att förlora — att öppna en webbsida är det naturligaste för en Kindle. Kan din enhet ladda en sida kan den dela ut korten."
+    },
+    {
+      "q": "Kan jag spela offline?",
+      "a": "Du behöver internet första gången du öppnar sidan, eftersom webbplatsen levereras som en vanlig webbsida och inte som en nedladdningsbar app. När sidan laddats körs spelet på din enhet — men e-läsarwebbläsare är inte byggda för offlineläge, så räkna med att vara uppkopplad när du börjar."
+    }
+  ],
+  "cta": {
+    "label": "Gillar du solitaire? Gör om valfri webbartikel till EPUB och läs den på din Kindle — gratis verktyg på e-ink.me",
+    "href": "https://e-ink.me"
+  },
+  "related": {
+    "category": "puzzle",
+    "relatedSlugs": [
+      "2048",
+      "sudoku",
+      "minesweeper",
+      "nonogram"
+    ]
+  }
+}

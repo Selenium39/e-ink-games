@@ -10,7 +10,7 @@
 //
 // 事件口径（与主站 snake_case 一致）：
 //   game_start    { game, locale, difficulty?, mode? }
-//   game_complete { game, locale, result: 'win'|'lose'|'complete', difficulty?, mode?, duration_s? }
+//   game_complete { game, locale, result: 'win'|'lose'|'complete', difficulty?, mode?, duration_s?, moves? }
 //   game_restart  { game, locale, difficulty?, mode? }
 // 不埋页面浏览（已有）、不埋每次点击/落子、不带任何个人信息。
 
@@ -28,6 +28,8 @@ export interface GameEventData {
   result?: GameResult;
   /** 本局用时（秒，取游戏自身计时器）；拿不到就不带，不为埋点改造游戏 */
   duration_s?: number;
+  /** 本局步数（玩家有效操作次数）；仅 game_complete 携带，能顺手统计的游戏带 */
+  moves?: number;
 }
 
 /** Umami 官方 snippet 暴露的 window.umami（Analytics.tsx 注入，defer 加载） */
@@ -89,6 +91,9 @@ export function trackGameEvent(
       if (typeof data.duration_s === "number" && isFinite(data.duration_s) && data.duration_s >= 0) {
         payload.duration_s = Math.round(data.duration_s);
       }
+      if (typeof data.moves === "number" && isFinite(data.moves) && data.moves >= 0) {
+        payload.moves = Math.round(data.moves);
+      }
     }
     umami.track(event, payload);
   } catch {
@@ -106,11 +111,15 @@ export function trackGameEvent(
  *  - restart()  局内重开/再来一局/换难度换模式：报一次并重置单局标记，新一局可再次
  *               上报 start/complete。本局尚未开始过（没 start 也没 complete）则只重置、
  *               不报——避免「落地就点新局」产生没有对应开局的孤儿 restart。
+ *  - resume()   存档恢复的进行中局：本局在先前会话已开过局，只置标记、不再重复上报
+ *               game_start（同局防重复跨刷新成立），完局仍可正常上报 complete。
  */
 export interface GameSession {
   start(data?: GameEventData): void;
   complete(result: GameResult, data?: GameEventData): void;
   restart(data?: GameEventData): void;
+  /** 存档恢复：标记本局已开局，不再重复上报 game_start */
+  resume(): void;
 }
 
 export function createGameSession(game: string): GameSession {
@@ -132,6 +141,7 @@ export function createGameSession(game: string): GameSession {
         if (data.difficulty !== undefined) payload.difficulty = data.difficulty;
         if (data.mode !== undefined) payload.mode = data.mode;
         if (data.duration_s !== undefined) payload.duration_s = data.duration_s;
+        if (data.moves !== undefined) payload.moves = data.moves;
       }
       payload.result = result;
       trackGameEvent("game_complete", game, payload);
@@ -143,6 +153,10 @@ export function createGameSession(game: string): GameSession {
       completed = false;
       if (!wasActive) return;
       trackGameEvent("game_restart", game, data);
+    },
+
+    resume(): void {
+      started = true;
     },
   };
 }
